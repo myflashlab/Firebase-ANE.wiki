@@ -40,7 +40,7 @@ You will simply save a lot of time and money if you decide to use Firebase. Just
 ### How should I start using Firebase in my Air app? ###
 Don't be fooled by the long list of features Firebase provides! We have transpiled every Firebase library to ActionScript through our pile of Firebase ANEs. You can use only the ANEs you need. All of our Firebase ANEs will run over the FirebaseCore.ane. For instance, if you wish to use the Firebase Cloud Messaging service, FCM, you would need to embed the Core Firebase ANE first and then embed the FCM ane and then, you will have access to all the features that FCM provides.
 
-To begin with, read the **get started** section on the right side of this Wiki page. Also you will enjoy watching this introduction video:  
+To begin with, read the [**get started**](https://github.com/myflashlab/Firebase-ANE/wiki/A.-Get-Started) section on the right side of this Wiki page. Also you will enjoy watching this introduction video:  
 
 [![Firebase introduction](http://img.youtube.com/vi/O17OWyx08Cg/0.jpg)](http://www.youtube.com/watch?v=O17OWyx08Cg)
 

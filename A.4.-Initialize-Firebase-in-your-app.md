@@ -26,6 +26,14 @@ FOR ANDROID:
 	<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
     <uses-permission android:name="android.permission.WAKE_LOCK"/>
 	
+	<!-- 
+		Required by firebase_iid.ane 
+		Change "air.com.doitflash.firebaseCore" to your own app package name
+	-->
+	<uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+	<permission android:name="air.com.doitflash.firebaseCore.permission.C2D_MESSAGE" android:protectionLevel="signature" />
+	<uses-permission android:name="air.com.doitflash.firebaseCore.permission.C2D_MESSAGE" />
+	
 	<application>
 		
 		<activity>
@@ -54,6 +62,27 @@ FOR ANDROID:
 		<meta-data 
 			android:name="com.google.android.gms.version" 
 			android:value="@integer/google_play_services_version" />
+		
+		<!-- 
+			Required by firebase_iid.ane 
+			Change "air.com.doitflash.firebaseCore" to your own app package name
+		-->
+		<receiver
+            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+            android:exported="true"
+            android:permission="com.google.android.c2dm.permission.SEND" >
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+                <action android:name="com.google.android.c2dm.intent.REGISTRATION" />
+                <category android:name="air.com.doitflash.firebaseCore" />
+            </intent-filter>
+        </receiver>
+		<receiver android:name="com.google.firebase.iid.FirebaseInstanceIdInternalReceiver" android:exported="false" />
+		<service android:name="com.google.firebase.iid.FirebaseInstanceIdService" android:exported="true">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.INSTANCE_ID_EVENT" />
+            </intent-filter>
+        </service>
 		
 	</application>
 </manifest>
@@ -84,6 +113,7 @@ Embedding the ANE:
 	
 	<!-- download the dependency ANEs from https://github.com/myflashlab/common-dependencies-ANE -->
 	<extensionID>com.myflashlab.air.extensions.dependency.firebase.common</extensionID>
+	<extensionID>com.myflashlab.air.extensions.dependency.firebase.iid</extensionID>
 	<extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.basement</extensionID>
 	<extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.tasks</extensionID>
 	<extensionID>com.myflashlab.air.extensions.dependency.androidSupport</extensionID>

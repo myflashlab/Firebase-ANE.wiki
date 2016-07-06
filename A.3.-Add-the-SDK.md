@@ -5,6 +5,7 @@ If you would like to integrate any of the Firebase ANEs into your Air app, the f
 ```firebaseCore.ane``` is dependent on the following ANEs. You need to add these to your project too. You can [download them from here](https://github.com/myflashlab/common-dependencies-ANE).
 * androidSupport.ane
 * firebase_common.ane
+* firebase_iid.ane
 * googlePlayServices_basement.ane
 * googlePlayServices_tasks.ane
 

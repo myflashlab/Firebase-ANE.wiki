@@ -6,6 +6,7 @@ If you would like to integrate any of the Firebase ANEs into your Air app, the f
 * androidSupport.ane
 * firebase_common.ane
 * googlePlayServices_basement.ane
+* googlePlayServices_tasks.ane
 
 **On the iOS side**
 ```firebaseCore.ane``` is dependent on the following frameworks. You can download the required iOS frameworks for the core [from here](https://github.com/myflashlab/Firebase-ANE/blob/master/FirebaseCoreFrameworks.zip). After you downloaded the frameworks, you need to copy them to the "yourAirSDK\lib\aot\stub" folder of your AdobeAir SDK.

@@ -1,2 +1,95 @@
 ## Initialize Firebase in your app ##
-Coming soon
+Initializing Firebase in your Adobe Air project is super easy. First you should import the core Firebase class:
+```actionscript
+import com.myflashlab.air.extensions.firebase.core.Firebase;
+```
+Then, simply call:
+```actionscript
+Firebase.init();
+```
+**NOTE 1:** Firebase should be initialized in your app as soon as possible. The best location for initializinf the Firebase ANE, is in the constructor function of your app document-class.
+
+**NOTE 2:** The ```Firebase.init();``` method returns a Boolean value which indicates if the ANE has been able to correctly locate the Firebase config files. If you have not yet added the config files to your project, make sure to read [this Wiki](https://github.com/myflashlab/Firebase-ANE/wiki/A.2.-Add-Firebase-to-your-app).
+
+**NOTE 3:** Run your app on a real device not on a simulator.
+
+-----------------------
+Before running your app, you should make sure your Air manifest .xml file is configured correctly. The ```firebaseCore.ane``` requires you to configure your manifest file as follow. Other Firebase features may need additional setups which will be explained in their own documentations.
+
+```xml
+<!--
+FOR ANDROID:
+-->
+<manifest android:installLocation="auto">
+	
+	<uses-permission android:name="android.permission.INTERNET" />
+	<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+	
+	<application>
+		
+		<activity>
+			<intent-filter>
+				<action android:name="android.intent.action.MAIN" />
+				<category android:name="android.intent.category.LAUNCHER" />
+			</intent-filter>
+			<intent-filter>
+				<action android:name="android.intent.action.VIEW" />
+				<category android:name="android.intent.category.BROWSABLE" />
+				<category android:name="android.intent.category.DEFAULT" />
+			</intent-filter>
+		</activity>
+		
+		<!-- 
+			Required by the firebase_common.ane 
+			Change "air.com.doitflash.firebaseCore" to your own app package name
+		-->
+		<provider
+			android:name="com.google.firebase.provider.FirebaseInitProvider"
+			android:authorities="air.com.doitflash.firebaseCore.firebaseinitprovider"
+			android:exported="false"
+			android:initOrder="100" />
+		
+		<!-- Required by the googlePlayServices_basement.ane -->
+		<meta-data 
+			android:name="com.google.android.gms.version" 
+			android:value="@integer/google_play_services_version" />
+		
+	</application>
+</manifest>
+
+
+
+
+
+<!--
+FOR iOS:
+-->
+	<InfoAdditions>
+		
+		<!--iOS 7.0 or higher can support this ANE-->
+		<key>MinimumOSVersion</key>
+		<string>7.0</string>
+		
+	</InfoAdditions>
+	
+	
+	
+	
+	
+<!--
+Embedding the ANE:
+-->
+  <extensions>
+	
+	<!-- download the dependency ANEs from https://github.com/myflashlab/common-dependencies-ANE -->
+	<extensionID>com.myflashlab.air.extensions.dependency.firebase.common</extensionID>
+	<extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.basement</extensionID>
+	<extensionID>com.myflashlab.air.extensions.dependency.androidSupport</extensionID>
+	
+	<!-- And finally embed the Firebase core ANE -->
+	<extensionID>com.myflashlab.air.extensions.firebase.core</extensionID>
+	
+  </extensions>
+-->
+```

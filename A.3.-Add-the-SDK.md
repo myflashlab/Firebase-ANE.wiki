@@ -6,6 +6,7 @@ If you would like to integrate any of the Firebase ANEs into your Air app, the f
 * androidSupport.ane
 * firebase_common.ane
 * firebase_iid.ane
+* googlePlayServices_base.ane
 * googlePlayServices_basement.ane
 * googlePlayServices_tasks.ane
 

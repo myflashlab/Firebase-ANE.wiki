@@ -2,7 +2,7 @@
 These ANEs are available for the different Firebase features.
 * [firebaseCore.ane](https://github.com/myflashlab/Firebase-ANE/wiki/A.3.-Add-the-SDK)
 * [firebaseDatabase.ane](https://github.com/myflashlab/Firebase-ANE/wiki/B.1-Add-Realtime-DB)
-* firebaseRemoteConfig.ane (coming soon)
+* [firebaseRemoteConfig.ane](https://github.com/myflashlab/Firebase-ANE/wiki/C.2-Add-Remote-Config)
 * firebaseAuth.ane (coming soon)
 * firebaseDynamicLinks.ane (coming soon)
 * firebaseInvites.ane (coming soon)

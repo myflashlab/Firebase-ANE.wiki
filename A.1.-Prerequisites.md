@@ -8,7 +8,7 @@ Before you begin, you need a few things set up in your environment.
 **On the iOS side**
 * Minimum iOS version must be 7.0 or higher.
 * For Cloud Messaging:
-	- APNs certificate with Push Notifications enabled.
+	- APNs certificate with Push Notifications enabled. (You'll need this only for supporting the FCM)
 	- Make sure your .mobileprovision file is renewed after you added APNs to your app settings in Apple console.
 
 **On the Air side**

@@ -10,7 +10,11 @@ There are four methods for writing data to the Firebase Realtime Database:
 To write data to the Database, you need an instance of [DBReference](http://myflashlab.github.io/asdoc/com/myflashlab/air/extensions/firebase/db/DBReference.html) by calling [DB.getReference](http://myflashlab.github.io/asdoc/com/myflashlab/air/extensions/firebase/db/DB.html#getReference())
 
 ```actionscript
+// make a reference to the root of your database
 var myRef:DBReference = DB.getReference();
+
+// you may also make references to child nodes like:
+// var myRef:DBReference = DB.getReference("branch1/subBranch2");
 ```
 
 ## Basic write operations ##

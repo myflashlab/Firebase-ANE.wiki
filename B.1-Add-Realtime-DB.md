@@ -32,7 +32,10 @@ If you have already added ```firebaseCore.ane``` to your manifest .xml file, the
 	<!-- To support Firebase Realtime Database -->
 	<extensionID>com.myflashlab.air.extensions.firebase.realtimeDB</extensionID>
 	
-	<!-- download the dependency ANEs from https://github.com/myflashlab/common-dependencies-ANE -->
+	<!-- 
+		Download the dependency ANEs from https://github.com/myflashlab/common-dependencies-ANE
+		These dependencies are not required on the iOS side.
+	-->
 	<extensionID>com.myflashlab.air.extensions.dependency.firebase.database</extensionID>
 	<extensionID>com.myflashlab.air.extensions.dependency.firebase.database.connection</extensionID>
 	

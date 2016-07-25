@@ -1,5 +1,5 @@
 ## Add the SDK ##
-If you would like to integrate any of the Firebase ANEs into your Air app, the first thing you should do is to install the [firebaseCore.ane](http://www.myflashlabs.com/product/firebase-air-native-extension/) in your app.
+If you would like to integrate any of the Firebase ANEs into your Air app, the first thing you should do is to download and implement the [firebaseCore.ane](http://www.myflashlabs.com/product/firebase-air-native-extension/) in your app. If you are new to implementing ANEs into Adobe Air projects, [this playlist on YouTube](https://www.youtube.com/playlist?list=PL_mmSjScdnxnSDTMYb1iDX4LemhIJrt1O) should help you.
 
 **On the Android side**
 ```firebaseCore.ane``` is dependent on the following ANEs. You need to add these to your project too. You can [download them from here](https://github.com/myflashlab/common-dependencies-ANE).

@@ -116,7 +116,10 @@ Embedding the ANE:
 -->
   <extensions>
 	
-	<!-- download the dependency ANEs from https://github.com/myflashlab/common-dependencies-ANE -->
+	<!-- 
+		Download the dependency ANEs from https://github.com/myflashlab/common-dependencies-ANE
+		These dependencies are not required on the iOS side.
+	-->
 	<extensionID>com.myflashlab.air.extensions.dependency.firebase.common</extensionID>
 	<extensionID>com.myflashlab.air.extensions.dependency.firebase.iid</extensionID>
 	<extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.base</extensionID>

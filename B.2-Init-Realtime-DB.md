@@ -1,5 +1,5 @@
 ## Initialize Firebase Realtime Database ##
-You can initialize the realtime database by calling ```DB.init();```. As soon as you initialized the firebaseDatabase.ane in your project, you will be ready to read and write data to your Firebase database.
+You can initialize the realtime database by calling ```DB.init();``` As soon as you initialized the firebaseDatabase.ane in your project, you will be ready to read and write data to your Firebase database.
 
 **NOTE:** Make sure you have already initialized the [Firebase core](https://github.com/myflashlab/Firebase-ANE/wiki/A.4.-Initialize-Firebase-in-your-app) before trying any other Firebase child ANEs.
 

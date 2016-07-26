@@ -1,6 +1,3 @@
-**NOTICE: Firebase ANE is currently in Beta mode and is not yet available to public. Make sure you are registered in our [newsletter](http://www.myflashlabs.com/contact/) to be notified as soon as it's ready. You may also watch the approximate release dates of each Firebase child ANE [here](https://github.com/myflashlab/Firebase-ANE/milestones) Moreover, you may participate in the beta testing program and have early access to Firebase ANEs by dropping us an email from [here](http://www.myflashlabs.com/contact/).**
---------------------------------------------------
-
 Thanks for your interest in our [Firebase Air Native Extension](http://www.myflashlabs.com/product/firebase-air-native-extension/). This Wiki includes all the information you would need to setup Firebase services in your Air app. But before talking about the tech side, let's take a few minutes and see why Firebase is such a big deal.
 
 ### What is firebase and what does it do? ###

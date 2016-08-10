@@ -1,21 +1,14 @@
 ## Add the SDK ##
 If you would like to integrate any of the Firebase ANEs into your Air app, the first thing you should do is to download and implement the [firebaseCore.ane](http://www.myflashlabs.com/product/firebase-air-native-extension/) in your app. If you are new to implementing ANEs into Adobe Air projects, [this playlist on YouTube](https://www.youtube.com/playlist?list=PL_mmSjScdnxnSDTMYb1iDX4LemhIJrt1O) should help you.
 
-**On the Android side**
-```firebaseCore.ane``` is dependent on the following ANEs. You need to add these to your project too. You can [download them from here](https://github.com/myflashlab/common-dependencies-ANE).
-* androidSupport.ane
-* firebase_common.ane
-* firebase_iid.ane
-* googlePlayServices_base.ane
-* googlePlayServices_basement.ane
-* googlePlayServices_tasks.ane
+Every Firebase ANE is dependent on other different ANEs or Frameworks. These dependencies are explained in details in [this document](https://github.com/myflashlab/Firebase-ANE/blob/master/Dependencies.md).
 
-**On the iOS side**
-```firebaseCore.ane``` is dependent on the following frameworks. You can download the required iOS frameworks for the core [from here](https://github.com/myflashlab/Firebase-ANE/blob/master/FirebaseCoreFrameworks.zip). After you downloaded the frameworks, you need to copy them to the "yourAirSDK\lib\aot\stub" folder of your AdobeAir SDK.
-* FirebaseAnalytics.framework
-* FirebaseInstanceID.framework
-* GoogleInterchangeUtilities.framework
-* GoogleSymbolUtilities.framework
-* GoogleUtilities.framework
+**Note1**: When adding an ANE dependency to your project, you don't need to initialize it in your AS3 code. All you have to make sure of is that the dependency ANEs are embedded in your project. To do that, check your manifest .xml file and you must see them indexed. [something like this](https://github.com/myflashlab/Firebase-ANE/blob/master/FD/application.xml#L140-L149)  
 
-After you correctly added the *core* Firebase ANE, you can add any other features which the required setup for each of them will be explained individually in their own documentation. Each Firebase feature may require other dependency ANEs or other ```.framework``` files. They may also need additional iOS resource ```.bundle``` files which will be all explained in their related documentation.
+**Note2**: Another method to make sure you have added all the dependency ANEs required for your Android build, is to call the [checkDependencies()](https://github.com/myflashlab/Firebase-ANE/blob/master/FD/src/Main.as#L148-L149) method available on every Firebase child ANE. This method will check if all the dependency ANEs are available and if they are not, it will throw an error message and will tell you which ANEs are missing exactly.
+
+**Note3:** Dependency Frameworks for the iOS side, must be copied to your AdobeAir SDK to the following path: "yourAirSDK\lib\aot\stub"  
+
+**Note4:** Some Firebase child ANEs may need additional iOS resource files. These resources have ```.bundle``` as their file name. In case a child ANE includes such resources, you need to copy the ```.bundle``` files to the root of your project next to your main .swf file.
+
+After you correctly added the *core* Firebase ANE, you can add any other features which the required setup for each of them will be explained individually in their own documentation.

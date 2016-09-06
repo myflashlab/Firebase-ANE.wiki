@@ -29,7 +29,7 @@
 * [2. Init Authentication](https://github.com/myflashlab/Firebase-ANE/wiki/D.2-Init-Authentication)
 
 ----------------------------
-[Get Started with Storage](https://github.com/myflashlab/Firebase-ANE/wiki/E.Storage)
+[Get Started with Storage](https://github.com/myflashlab/Firebase-ANE/wiki/E.-Storage)
 * [1. Add Storage ANE](https://github.com/myflashlab/Firebase-ANE/wiki/E.1-Add-Storage)
 * [2. Init Storage ANE](https://github.com/myflashlab/Firebase-ANE/wiki/E.2-Init-Storage)
 * [3. Upload Files to Storage](https://github.com/myflashlab/Firebase-ANE/wiki/E.3-Upload-Files)

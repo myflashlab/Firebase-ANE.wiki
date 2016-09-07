@@ -20,6 +20,8 @@ Read Google original documentation [here](https://firebase.google.com/docs/stora
 * [How to initialize Firebase Storage ANE](https://github.com/myflashlab/Firebase-ANE/wiki/E.2-Init-Storage)
 * [How to upload files to Firebase Storage](https://github.com/myflashlab/Firebase-ANE/wiki/E.3-Upload-Files)
 * [How to download files from Storage to your Air app](https://github.com/myflashlab/Firebase-ANE/wiki/E.4-Download-Files)
+* [How to use file metadata](https://github.com/myflashlab/Firebase-ANE/wiki/E.5-Use-File-Metadata)
+* [How to delete files in storage references](https://github.com/myflashlab/Firebase-ANE/wiki/E.6-Delete-Files)
 
 --------------------------------------
 **DISCRIMINATION:** Firebase SDKs are developed by Google and they own every copyright to the Firebase "native" projects. However, we have used their "compiled" native SDKs to develop the ActionScript API to be used in Adobe Air mobile projects. Moreover, as far as the documentations, we have copied and when needed has modified the Google documents so it will fit the needs of Adobe Air community. If you wish to see the original documentations in Android/iOS, [visit here](https://firebase.google.com/docs/). But if you are interested to do things in Adobe Air, then you are in the right place.

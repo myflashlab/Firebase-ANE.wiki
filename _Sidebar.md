@@ -34,3 +34,5 @@
 * [2. Init Storage ANE](https://github.com/myflashlab/Firebase-ANE/wiki/E.2-Init-Storage)
 * [3. Upload Files to Storage](https://github.com/myflashlab/Firebase-ANE/wiki/E.3-Upload-Files)
 * [4. Download Files to Air](https://github.com/myflashlab/Firebase-ANE/wiki/E.4-Download-Files)
+* [5. Use File Metadata](https://github.com/myflashlab/Firebase-ANE/wiki/E.5-Use-File-Metadata)
+* [6. Delete Files](https://github.com/myflashlab/Firebase-ANE/wiki/E.6-Delete-Files)

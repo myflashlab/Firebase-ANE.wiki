@@ -36,3 +36,8 @@
 * [4. Download Files to Air](https://github.com/myflashlab/Firebase-ANE/wiki/E.4-Download-Files)
 * [5. Use File Metadata](https://github.com/myflashlab/Firebase-ANE/wiki/E.5-Use-File-Metadata)
 * [6. Delete Files](https://github.com/myflashlab/Firebase-ANE/wiki/E.6-Delete-Files)
+
+----------------------------
+[Get Started with Crash](https://github.com/myflashlab/Firebase-ANE/wiki/F.-Crash)
+* [1. Add Crash ANE](https://github.com/myflashlab/Firebase-ANE/wiki/F.1-Add-Crash)
+* [2. Init Crash ANE](https://github.com/myflashlab/Firebase-ANE/wiki/F.2-Init-Crash)

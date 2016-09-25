@@ -18,6 +18,22 @@ function onCreateNewUserResult(e:AuthEvents):void
 
 You can also create new password-authenticated users from the Authentication section of the [Firebase console](https://firebase.google.com/console/), on the Users page.
 
+## Anonymous Authentication ##
+You can use Firebase Authentication to create and use temporary anonymous accounts to authenticate with Firebase. These temporary anonymous accounts can be used to allow users who haven't yet signed up to your app to to work with data protected by security rules. If an anonymous user decides to sign up to your app, you can [link](http://myflashlab.github.io/asdoc/com/myflashlab/air/extensions/firebase/auth/FirebaseUser.html#linkWithCredential()) their sign-in credentials to the anonymous account so that they can continue to work with their protected data in future sessions.
+
+Before you begin make sure you have enable anonymous auth on the Sign-in Methods page.
+
+```actionscript
+Auth.init();
+Auth.listener.addEventListener(AuthEvents.SIGN_IN_RESULT, onSignInResult);
+Auth.signIn(null); // instead of passing the login credential, just pass null
+
+function onSignInResult(e:AuthEvents):void
+{
+	trace("onSignInResult result=" + e.result, "     msg=" + e.msg);
+}
+```
+
 ## Get the currently signed-in user ##
 The recommended way to get the current user is by setting a listener on the Auth object:
 ```actionscript

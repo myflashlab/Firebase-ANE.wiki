@@ -3,13 +3,13 @@ These ANEs are available for the different Firebase features.
 * [firebaseCore.ane](https://github.com/myflashlab/Firebase-ANE/wiki/A.3.-Add-the-SDK)
 * [firebaseDatabase.ane](https://github.com/myflashlab/Firebase-ANE/wiki/B.1-Add-Realtime-DB)
 * [firebaseRemoteConfig.ane](https://github.com/myflashlab/Firebase-ANE/wiki/C.2-Add-Remote-Config)
-* firebaseAuth.ane (coming soon)
+* [firebaseAuth.ane](https://github.com/myflashlab/Firebase-ANE/wiki/D.1-Add-Authentication)
 * firebaseDynamicLinks.ane (coming soon)
 * firebaseInvites.ane (coming soon)
-* firebaseStorage.ane (coming soon)
+* [firebaseStorage.ane](https://github.com/myflashlab/Firebase-ANE/wiki/E.1-Add-Storage)
 * firebaseAppIndexing.ane (coming soon)
 * firebaseAnalytics.ane (coming soon)
-* firebaseCrash.ane (coming soon)
-* firebaseMessaging.ane (coming soon)
+* [firebaseCrash.ane](https://github.com/myflashlab/Firebase-ANE/wiki/F.1-Add-Crash)
+* [firebaseMessaging.ane](https://github.com/myflashlab/Firebase-ANE/wiki/G.1-Add-FCM)
 
-Each of the above ANEs may need additional dependencies which can be [found here](https://github.com/myflashlab/common-dependencies-ANE). Detailed instruction will be given to you in their own documentations.
+Each of the above ANEs may need additional Frameworks or ANE dependencies which are described in details [here](https://github.com/myflashlab/Firebase-ANE/blob/master/Dependencies.md).

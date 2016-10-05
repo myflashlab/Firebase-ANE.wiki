@@ -4,14 +4,18 @@ Crash Reporting creates detailed reports of the errors in your app. Errors are g
 Crash Reporting is currently in [beta release](https://support.google.com/firebase/answer/7011258) while we resolve some known issues on [Android](https://firebase.google.com/docs/crash/android#known-issues) and [iOS](https://firebase.google.com/docs/crash/ios#known-issues).
 
 ## Key capabilities ##
-* **Monitor fatal and non-fatal errors** Monitor fatal errors in iOS and fatal and non-fatal errors in Android. Reports are triaged by the severity of impact on users.
-* **Collect the data you need to diagnose problems** Each report contains a full stack trace as well as device characteristics, performance data, and user circumstances when the error took place. Similar reports are automatically clustered to make it easier to identify related bugs.  
-* **Integrate with Analytics** Errors captured are set as app_exception events in Analytics, allowing you to filter audiences based on who sees errors.
-* **Free and easy** Crash Reporting is free to use. Once you've added Firebase to your app, it's just a few lines of code to enable comprehensive error reporting. 
+Capability | Description
+------------ | -------------
+Monitor fatal and non-fatal errors | Monitor fatal errors in iOS and fatal and non-fatal errors in Android. Reports are triaged by the severity of impact on users.
+Collect the data you need to diagnose problems | Each report contains a full stack trace as well as device characteristics, performance data, and user circumstances when the error took place. Similar reports are automatically clustered to make it easier to identify related bugs.  
+Integrate with Analytics | Errors captured are set as app_exception events in Analytics, allowing you to filter audiences based on who sees errors.
+Free and easy | Crash Reporting is free to use. Once you've added Firebase to your app, it's just a few lines of code to enable comprehensive error reporting. 
 
 ## Implementation path ##
-1. **Connect your app** Add the Core ANE and then the Crash ANE into your project. Crash Reporting is enabled as soon as you add the necessary dependencies to your Podfile on iOS or Gradle file on Android. Once enabled, crash data will begin appearing in the Firebase console. 
-2. **Add custom logs** Custom log messages supplement the details automatically sent in a crash report. Pass custom data as a string to ```Crash.log()```, and you'll see the results in the Firebase console.
+Step | Description
+------------ | -------------
+Connect your app | Add the Core ANE and then the Crash ANE into your project. Crash Reporting is enabled as soon as you add the necessary dependencies to your Podfile on iOS or Gradle file on Android. Once enabled, crash data will begin appearing in the Firebase console. 
+Add custom logs | Custom log messages supplement the details automatically sent in a crash report. Pass custom data as a string to ```Crash.log()```, and you'll see the results in the Firebase console.
 
 ## User privacy ##
 [Firebase Crash Reporting does not itself collect any personally identifiable information...](https://firebase.google.com/docs/crash/#user_privacy)

@@ -2,52 +2,67 @@
 
 ----------------------------
 [Get Started with Firebase Core in Air](https://github.com/myflashlab/Firebase-ANE/wiki/A.-Get-Started)
-* [1. Prerequisites](https://github.com/myflashlab/Firebase-ANE/wiki/A.1.-Prerequisites)
-* [2. Add Firebase to your app](https://github.com/myflashlab/Firebase-ANE/wiki/A.2.-Add-Firebase-to-your-app)
-* [3. Add the Firebase SDK](https://github.com/myflashlab/Firebase-ANE/wiki/A.3.-Add-the-SDK)
-* [4. Init Firebase Core](https://github.com/myflashlab/Firebase-ANE/wiki/A.4.-Initialize-Firebase-in-your-app)
-* [5. Available ANEs](https://github.com/myflashlab/Firebase-ANE/wiki/A.5.-Available-ANEs)
+
+1. [Prerequisites](https://github.com/myflashlab/Firebase-ANE/wiki/A.1.-Prerequisites)
+2. [Add Firebase to your app](https://github.com/myflashlab/Firebase-ANE/wiki/A.2.-Add-Firebase-to-your-app)
+3. [Add the Firebase SDK](https://github.com/myflashlab/Firebase-ANE/wiki/A.3.-Add-the-SDK)
+4. [Init Firebase Core](https://github.com/myflashlab/Firebase-ANE/wiki/A.4.-Initialize-Firebase-in-your-app)
+5. [Available ANEs](https://github.com/myflashlab/Firebase-ANE/wiki/A.5.-Available-ANEs)
 
 ----------------------------
 [Get Started with Realtime Database](https://github.com/myflashlab/Firebase-ANE/wiki/B.-Realtime-Database)
-* [1. Add Realtime Database](https://github.com/myflashlab/Firebase-ANE/wiki/B.1-Add-Realtime-DB)
-* [2. Init Realtime Database](https://github.com/myflashlab/Firebase-ANE/wiki/B.2-Init-Realtime-DB)
-* [3. Structure Your Database](https://github.com/myflashlab/Firebase-ANE/wiki/B.3-Structure-Your-Database)
-* [4. Save Data](https://github.com/myflashlab/Firebase-ANE/wiki/B.4-Save-Data)
-* [5. Retrieve Data](https://github.com/myflashlab/Firebase-ANE/wiki/B.5-Retrieve-Data)
-* [6. Enable Offline Capabilities](https://github.com/myflashlab/Firebase-ANE/wiki/B.6-Enable-Offline-Capabilities)
+
+1. [Add Realtime Database](https://github.com/myflashlab/Firebase-ANE/wiki/B.1-Add-Realtime-DB)
+2. [Init Realtime Database](https://github.com/myflashlab/Firebase-ANE/wiki/B.2-Init-Realtime-DB)
+3. [Structure Your Database](https://github.com/myflashlab/Firebase-ANE/wiki/B.3-Structure-Your-Database)
+4. [Save Data](https://github.com/myflashlab/Firebase-ANE/wiki/B.4-Save-Data)
+5. [Retrieve Data](https://github.com/myflashlab/Firebase-ANE/wiki/B.5-Retrieve-Data)
+6. [Enable Offline Capabilities](https://github.com/myflashlab/Firebase-ANE/wiki/B.6-Enable-Offline-Capabilities)
 
 ----------------------------
 [Get Started with Remote Config](https://github.com/myflashlab/Firebase-ANE/wiki/C.-Remote-Config)
-* [1. Parameters and Conditions](https://github.com/myflashlab/Firebase-ANE/wiki/C.1-Parameters-and-Conditions)
-* [2. Add Remote Config](https://github.com/myflashlab/Firebase-ANE/wiki/C.2-Add-Remote-Config)
-* [3. Init Remote Config](https://github.com/myflashlab/Firebase-ANE/wiki/C.3-Init-Remote-Config)
+
+1. [Parameters and Conditions](https://github.com/myflashlab/Firebase-ANE/wiki/C.1-Parameters-and-Conditions)
+2. [Add Remote Config](https://github.com/myflashlab/Firebase-ANE/wiki/C.2-Add-Remote-Config)
+3. [Init Remote Config](https://github.com/myflashlab/Firebase-ANE/wiki/C.3-Init-Remote-Config)
 
 ----------------------------
 [Get Started with Authentication](https://github.com/myflashlab/Firebase-ANE/wiki/D.-Authentication)
-* [1. Add Authentication](https://github.com/myflashlab/Firebase-ANE/wiki/D.1-Add-Authentication)
-* [2. Init Authentication](https://github.com/myflashlab/Firebase-ANE/wiki/D.2-Init-Authentication)
+
+1. [Add Authentication](https://github.com/myflashlab/Firebase-ANE/wiki/D.1-Add-Authentication)
+2. [Init Authentication](https://github.com/myflashlab/Firebase-ANE/wiki/D.2-Init-Authentication)
 
 ----------------------------
 [Get Started with Storage](https://github.com/myflashlab/Firebase-ANE/wiki/E.-Storage)
-* [1. Add Storage ANE](https://github.com/myflashlab/Firebase-ANE/wiki/E.1-Add-Storage)
-* [2. Init Storage ANE](https://github.com/myflashlab/Firebase-ANE/wiki/E.2-Init-Storage)
-* [3. Upload Files to Storage](https://github.com/myflashlab/Firebase-ANE/wiki/E.3-Upload-Files)
-* [4. Download Files to Air](https://github.com/myflashlab/Firebase-ANE/wiki/E.4-Download-Files)
-* [5. Use File Metadata](https://github.com/myflashlab/Firebase-ANE/wiki/E.5-Use-File-Metadata)
-* [6. Delete Files](https://github.com/myflashlab/Firebase-ANE/wiki/E.6-Delete-Files)
+
+1. [Add Storage ANE](https://github.com/myflashlab/Firebase-ANE/wiki/E.1-Add-Storage)
+2. [Init Storage ANE](https://github.com/myflashlab/Firebase-ANE/wiki/E.2-Init-Storage)
+3. [Upload Files to Storage](https://github.com/myflashlab/Firebase-ANE/wiki/E.3-Upload-Files)
+4. [Download Files to Air](https://github.com/myflashlab/Firebase-ANE/wiki/E.4-Download-Files)
+5. [Use File Metadata](https://github.com/myflashlab/Firebase-ANE/wiki/E.5-Use-File-Metadata)
+6. [Delete Files](https://github.com/myflashlab/Firebase-ANE/wiki/E.6-Delete-Files)
 
 ----------------------------
 [Get Started with Crash](https://github.com/myflashlab/Firebase-ANE/wiki/F.-Crash)
-* [1. Add Crash ANE](https://github.com/myflashlab/Firebase-ANE/wiki/F.1-Add-Crash)
-* [2. Init Crash ANE](https://github.com/myflashlab/Firebase-ANE/wiki/F.2-Init-Crash)
+
+1. [Add Crash ANE](https://github.com/myflashlab/Firebase-ANE/wiki/F.1-Add-Crash)
+2. [Init Crash ANE](https://github.com/myflashlab/Firebase-ANE/wiki/F.2-Init-Crash)
 
 ----------------------------
 [Get Started with FCM](https://github.com/myflashlab/Firebase-ANE/wiki/G.-FCM)
-* [1. Add FCM ANE](https://github.com/myflashlab/Firebase-ANE/wiki/G.1-Add-FCM)
-* [2. Init FCM ANE](https://github.com/myflashlab/Firebase-ANE/wiki/G.2-Init-FCM)
-* [3. Send Your 1st Message](https://github.com/myflashlab/Firebase-ANE/wiki/G.3-First-Message)
-* 4. Send Multiple Messages
-* [5. Send Msg to Topics](https://github.com/myflashlab/Firebase-ANE/wiki/G.5-Send-Messages-to-Topics)
-* 6. Send to Device Groups
-* 7. Send Upstream Message
+
+1. [Add FCM ANE](https://github.com/myflashlab/Firebase-ANE/wiki/G.1-Add-FCM)
+2. [Init FCM ANE](https://github.com/myflashlab/Firebase-ANE/wiki/G.2-Init-FCM)
+3. [Send Your 1st Message](https://github.com/myflashlab/Firebase-ANE/wiki/G.3-First-Message)
+4. Send Multiple Messages
+5. [Send Msg to Topics](https://github.com/myflashlab/Firebase-ANE/wiki/G.5-Send-Messages-to-Topics)
+6. Send to Device Groups
+7. Send Upstream Message
+
+----------------------------
+[Get Started with Analytics](https://github.com/myflashlab/Firebase-ANE/wiki/H.-Analytics)
+
+1. [Add Analytics ANE](https://github.com/myflashlab/Firebase-ANE/wiki/H.1-Add-Analytics)
+2. [Init Analytics ANE](https://github.com/myflashlab/Firebase-ANE/wiki/H.2-Init-Analytics)
+3. [Log Events](https://github.com/myflashlab/Firebase-ANE/wiki/H.3-Log-Events)
+4. [Set User Properties](https://github.com/myflashlab/Firebase-ANE/wiki/H.4-Set-User-Properties)

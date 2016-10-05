@@ -2,18 +2,22 @@
 Firebase Remote Config is a cloud service that lets you change the behavior and appearance of your app without requiring users to download an app update. When using Remote Config, you create in-app default values that control the behavior and appearance of your app. Then, you can later use the Firebase console to override in-app default values for all app users or for segments of your userbase. Your app controls when updates are applied, and it can frequently check for updates and apply them with a negligible impact on performance.
 
 ## Key functions ##
-* **Quickly roll out changes to your app's userbase:** You can make changes to your app's default behavior and appearance by changing server-side parameter values. For example, you could change your app's layout or color theme to support a seasonal promotion, with no need to publish an app update.
-* **Customize your app for segments of your userbase:** You can use Remote Config to provide variations on your app's user experience to different segments of your userbase by app version, by Firebase Analytics audience, by language, and more.
-* **Run A/B tests to improve your app:** You can use Remote Config random percentile targeting with Firebase Analytics to A/B test improvements to your app across different segments of your userbase so that you can validate improvements before rolling them out to your entire userbase. 
+Function | Description
+------------ | -------------
+Quickly roll out changes to your app's userbase | You can make changes to your app's default behavior and appearance by changing server-side parameter values. For example, you could change your app's layout or color theme to support a seasonal promotion, with no need to publish an app update.
+Customize your app for segments of your userbase | You can use Remote Config to provide variations on your app's user experience to different segments of your userbase by app version, by Firebase Analytics audience, by language, and more.
+Run A/B tests to improve your app | You can use Remote Config random percentile targeting with Firebase Analytics to A/B test improvements to your app across different segments of your userbase so that you can validate improvements before rolling them out to your entire userbase. 
 
 ## How does it work? ##
 Read Google original documentation [here](https://firebase.google.com/docs/remote-config/#how_does_it_work).
 
 ## Implementation path ##
-1. **Instrument your app with Remote Config.** Define which aspects of your app's behavior and appearance you want to be able to change using Remote Config, and translate these into the parameters that you will use in your app. 
-2. **Set default parameter values.** Set the in-app default values for Remote Config parameters using ```RemoteConfig.setDefaults();```. 
-3. **Add logic to fetch, activate, and get parameter values.** Your app can safely and efficiently fetch parameter values from the server and activate those fetched values. So, you can write your app without worrying about the best time to fetch values, or even whether any server-side values exist. Your app uses ```RemoteConfig.getValue``` method to get the value of a parameter, similar to reading the value of a local variable defined in your app. 
-4. **(As needed) Update server-side default and conditional parameter values.** You can define values in the Firebase console to override in-app default values. You can do this before or after you launch your app, because the same get method access in-app default values and values fetched from the server. 
+Step | Description
+------------ | -------------
+Instrument your app with Remote Config | Define which aspects of your app's behavior and appearance you want to be able to change using Remote Config, and translate these into the parameters that you will use in your app. 
+Set default parameter values | Set the in-app default values for Remote Config parameters using ```RemoteConfig.setDefaults();```. 
+Add logic to fetch, activate, and get parameter values | Your app can safely and efficiently fetch parameter values from the server and activate those fetched values. So, you can write your app without worrying about the best time to fetch values, or even whether any server-side values exist. Your app uses ```RemoteConfig.getValue``` method to get the value of a parameter, similar to reading the value of a local variable defined in your app. 
+(As needed) Update server-side default and conditional parameter values | You can define values in the Firebase console to override in-app default values. You can do this before or after you launch your app, because the same get method access in-app default values and values fetched from the server. 
 
 ## Policies and limits ##
 Note the following policies:

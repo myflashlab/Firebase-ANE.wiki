@@ -3,9 +3,9 @@ If you would like to integrate any of the Firebase ANEs into your Air app, the f
 
 Every Firebase ANE is dependent on other different ANEs or Frameworks. These dependencies are explained in details in [this document](https://github.com/myflashlab/Firebase-ANE/blob/master/Dependencies.md).
 
-**Note1**: When adding an ANE dependency to your project, you don't need to initialize it in your AS3 code. All you have to make sure of is that the dependency ANEs are embedded in your project. To do that, check your manifest .xml file and you must see them indexed. [something like this](https://github.com/myflashlab/Firebase-ANE/blob/master/FD/application.xml#L140-L149)  
+**Note1**: When adding an ANE dependency to your project, you don't need to initialize it in your AS3 code. All you have to make sure of is that the dependency ANEs are embedded in your project. To do that, check your manifest .xml file and you must see them indexed. [something like this](https://github.com/myflashlab/Firebase-ANE/blob/master/FD/application.xml#L216-L222)  
 
-**Note2**: Another method to make sure you have added all the dependency ANEs required for your Android build, is to call the [checkDependencies()](https://github.com/myflashlab/Firebase-ANE/blob/master/FD/src/Main.as#L148-L149) method available on every Firebase child ANE. This method will check if all the dependency ANEs are available and if they are not, it will throw an error message and will tell you which ANEs are missing exactly.
+**Note2**: Another method to make sure you have added all the dependency ANEs required for your Android build, is to use the [ANE Inspector Tool](https://github.com/myflashlab/ANE-Inspector-Tool). This tool will check if all the dependency ANEs are available and if they are not, it will tell you which ANEs are missing exactly.
 
 **Note3:** Dependency Frameworks for the iOS side, must be copied to your AdobeAir SDK to the following path: "yourAirSDK\lib\aot\stub"  
 

@@ -19,24 +19,6 @@ Beside changes you need to make to your manifest .xml file when implementing the
 					Other settings required by the Firebase core or other ANEs...
 				-->
 				
-				<activity>
-					<intent-filter>
-						<action android:name="android.intent.action.MAIN" />
-						<category android:name="android.intent.category.LAUNCHER" />
-					</intent-filter>
-					<intent-filter>
-						<action android:name="android.intent.action.VIEW" />
-						<category android:name="android.intent.category.BROWSABLE" />
-						<category android:name="android.intent.category.DEFAULT" />
-						
-						<!--
-							You must add your full app package name starting with "air." 
-							so FCM notifications can open your app when they are touched.
-						-->
-						<data android:scheme="air.your.app.package.name" />
-					</intent-filter>
-				</activity>
-				
 				<!-- Required by firebase_messaging.ane -->
 				<service android:name="com.myflashlab.firebase.fcm.MyFirebaseMessagingService">
 					<intent-filter>
@@ -48,6 +30,19 @@ Beside changes you need to make to your manifest .xml file when implementing the
 						<action android:name="com.google.firebase.INSTANCE_ID_EVENT"/>
 					</intent-filter>
 				</service>
+				<activity 
+					android:name="com.myflashlab.firebase.fcm.MyFirebaseMessagingIntent" 
+					android:theme="@style/Theme.Transparent"
+					android:exported="false"
+					android:noHistory="true"
+					android:clearTaskOnLaunch="true"
+					android:hardwareAccelerated="false"
+					android:stateNotNeeded="true">
+					<intent-filter>
+						<action android:name="MY_INTENT" />
+						<category android:name="android.intent.category.DEFAULT" />
+					</intent-filter>
+				</activity>
 				
 			</application>
 		</manifest>
@@ -62,6 +57,10 @@ Beside changes you need to make to your manifest .xml file when implementing the
 		<!-- 
 			Other settings required by the Firebase core or other ANEs...
 		-->
+		
+		<!--iOS 8.0 or higher can support this ANE-->
+		<key>MinimumOSVersion</key>
+		<string>8.0</string>
 		
 		<!-- Required by firebase_messaging.ane -->
 		<key>UIBackgroundModes</key>

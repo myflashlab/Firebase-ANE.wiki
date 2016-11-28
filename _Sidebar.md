@@ -58,6 +58,7 @@
 5. [Send Msg to Topics](https://github.com/myflashlab/Firebase-ANE/wiki/G.5-Send-Messages-to-Topics)
 6. Send to Device Groups
 7. Send Upstream Message
+8. [Understanding FCM Messages](https://github.com/myflashlab/Firebase-ANE/wiki/G.8-Understanding-FCM-Messages)
 
 ----------------------------
 [Get Started with Analytics](https://github.com/myflashlab/Firebase-ANE/wiki/H.-Analytics)

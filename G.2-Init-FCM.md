@@ -1,5 +1,5 @@
 ## Initialize Firebase FCM ##
-[firebaseMessaging.ane](http://www.myflashlabs.com/product/fcm-firebase-air-native-extension/) can be initialized similar to other Firebase child ANEs. simply by calling the [FCM.init();](http://myflashlab.github.io/asdoc/com/myflashlab/air/extensions/firebase/fcm/FCM.html#init()) method. However, considering that FCM is highly dependent on Google Play Services, you need to check for Google Play Services APK on the Android side before you init the FCM ANE. You can do so, like below after you [initialized the firebaseCore.ane](https://github.com/myflashlab/Firebase-ANE/wiki/A.4.-Initialize-Firebase-in-your-app) of course.
+[firebaseMessaging.ane](http://www.myflashlabs.com/product/fcm-firebase-air-native-extension/) can be initialized similar to other Firebase child ANEs. simply by calling the [FCM.init();](http://myflashlab.github.io/asdoc/com/myflashlab/air/extensions/firebase/fcm/FCM.html#init()) method. However, considering that FCM is highly dependent on Google Play Services, you need to check for Google Play Services APK on Android (the iOS side doesn't need this check) before you init the FCM ANE. You can do so, like below after you [initialized the firebaseCore.ane](https://github.com/myflashlab/Firebase-ANE/wiki/A.4.-Initialize-Firebase-in-your-app) of course.
 
 ```actionscript
 if (Firebase.os == Firebase.ANDROID) Firebase.checkGoogleAvailability(onCheckResult);
@@ -54,7 +54,7 @@ On initial startup of your app, the FCM SDK generates a registration token for t
 trace("token = " + FCM.getToken());
 ```
 
-Although [getToken()](http://myflashlab.github.io/asdoc/com/myflashlab/air/extensions/firebase/fcm/FCM.html#getToken()) returns the FCM token, it might return null if the token is not yet generated. So, it's needed to observe the token changes. Because the token could be rotated after initial startup, you are strongly recommended to retrieve the latest updated registration token.
+Although [getToken()](http://myflashlab.github.io/asdoc/com/myflashlab/air/extensions/firebase/fcm/FCM.html#getToken()) returns the FCM token, it might return null if the token is not yet generated. So, you should watch the token changes. Because the token could be rotated after initial startup, you are strongly recommended to retrieve the latest updated registration token.
 
 The registration token may change when: 
 * The app deletes Instance ID
@@ -62,7 +62,7 @@ The registration token may change when:
 * The user uninstalls/reinstall the app
 * The user clears app data.
 
-To monitor the token generation, you need to listen to ```FcmEvents.TOKEN_REFRESH``` event. This event fires whenever a new token is generated, so calling getToken in its context ensures that you are accessing a current, available registration token. Make sure you have added the required services to your [manifest](https://github.com/myflashlab/Firebase-ANE/wiki/G.1-Add-FCM).
+To monitor the token generation, you need to listen to ```FcmEvents.TOKEN_REFRESH``` event. This event fires whenever a new token is generated, so calling getToken in its context ensures that you are accessing a current, available registration token. Make sure you have added the required services/activities to your [manifest](https://github.com/myflashlab/Firebase-ANE/wiki/G.1-Add-FCM).
 
 ```actionscript
 FCM.listener.addEventListener(FcmEvents.TOKEN_REFRESH, onTokenRefresh);

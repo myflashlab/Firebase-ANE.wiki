@@ -30,3 +30,15 @@ In addition to the prescribed parameters, you can add the following parameters t
 * ```VALUE``` parameter: [VALUE](http://myflashlab.github.io/asdoc/com/myflashlab/air/extensions/firebase/analytics/AnalyticsParam.html#VALUE) is a general purpose parameter that is useful for accumulating a key metric that pertains to an event. Examples include revenue, distance, time, and points.
 
 If your application has specific needs not covered by a suggested event type, you can log your own custom events.
+
+## Confirm Events ##
+On Android you can enable verbose logging to monitor logging of events by the SDK to help verify that events are being logged properly. This includes both automatically and manually logged events.
+
+You can enable verbose logging with a series of adb commands: 
+```
+adb shell setprop log.tag.FA VERBOSE
+adb shell setprop log.tag.FA-SVC VERBOSE
+adb logcat -v time -s FA FA-SVC
+```
+
+This command displays your events in the Android Studio logcat, helping you immediately verify that events are being sent. 

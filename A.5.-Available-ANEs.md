@@ -8,7 +8,7 @@ These ANEs are available for the different Firebase features.
 * firebaseInvites.ane (coming soon)
 * [firebaseStorage.ane](https://github.com/myflashlab/Firebase-ANE/wiki/E.1-Add-Storage)
 * firebaseAppIndexing.ane (coming soon)
-* firebaseAnalytics.ane (coming soon)
+* [firebaseAnalytics.ane](https://github.com/myflashlab/Firebase-ANE/wiki/H.1-Add-Analytics)
 * [firebaseCrash.ane](https://github.com/myflashlab/Firebase-ANE/wiki/F.1-Add-Crash)
 * [firebaseMessaging.ane](https://github.com/myflashlab/Firebase-ANE/wiki/G.1-Add-FCM)
 

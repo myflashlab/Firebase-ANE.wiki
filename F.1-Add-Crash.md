@@ -7,27 +7,9 @@
 Before adding the Crash (or any of the other Firebase child ANEs) to your Adobe Air app, you need to make sure you have setup the [firebaseCore.ane](https://github.com/myflashlab/Firebase-ANE/wiki/A.3.-Add-the-SDK) correctly in your project. To add the Crash, you need to add the required ANEs and Frameworks to your project. These dependencies are explained in details in [this document](https://github.com/myflashlab/Firebase-ANE/blob/master/Dependencies.md).
 
 **Air manifest .xml file**
-Beside changes you need to make to your manifest .xml file when implementing the ```firebaseCore.ane``` you need to add the following changes also to make the Crash ANE work properly:
+If you have already added ```firebaseCore.ane``` to your manifest .xml file, then you are OK to continue with the Crash ANE. It does not require any extra settings to the manifest. However, you need to make sure you have added the required ANEs:
 
 ```xml
-<android>
-	<manifestAdditions>
-		<manifest android:installLocation="auto">
-			<application>
-				
-				<!-- 
-					Other settings required by the Firebase core or other ANEs...
-				-->
-				
-				<!-- Required by firebaseCrash.ane -->
-				<service android:name="com.google.firebase.crash.internal.service.FirebaseCrashReceiverService" android:process=":background_crash"/>
-				<service android:name="com.google.firebase.crash.internal.service.FirebaseCrashSenderService" android:process=":background_crash"/>
-				
-			</application>
-		</manifest>
-	</manifestAdditions>
-</android>
-
 <extensions>
 	
 	<!-- 
@@ -43,6 +25,7 @@ Beside changes you need to make to your manifest .xml file when implementing the
 		These dependencies are not required on the iOS side.
 	-->
 	<extensionID>com.myflashlab.air.extensions.dependency.firebase.crash</extensionID>
+	<extensionID>com.myflashlab.air.extensions.dependency.firebase.analytics.impl</extensionID>
 	
 </extensions>
 ```

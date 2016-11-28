@@ -45,6 +45,9 @@ FOR ANDROID:
 				<action android:name="android.intent.action.VIEW" />
 				<category android:name="android.intent.category.BROWSABLE" />
 				<category android:name="android.intent.category.DEFAULT" />
+				
+				<!-- Change "air.com.doitflash.firebaseCore" to your own app package name -->
+				<data android:scheme="air.com.doitflash.firebaseCore" />
 			</intent-filter>
 		</activity>
 		
@@ -101,9 +104,9 @@ FOR iOS:
 -->
 	<InfoAdditions>
 		
-		<!--iOS 7.0 or higher can support this ANE-->
+		<!--iOS 8.0 or higher can support this ANE-->
 		<key>MinimumOSVersion</key>
-		<string>7.0</string>
+		<string>8.0</string>
 		
 	</InfoAdditions>
 	
@@ -126,6 +129,7 @@ Embedding the ANE:
 	<extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.basement</extensionID>
 	<extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.tasks</extensionID>
 	<extensionID>com.myflashlab.air.extensions.dependency.androidSupport</extensionID>
+	<extensionID>com.myflashlab.air.extensions.dependency.overrideAir</extensionID>
 	
 	<!-- And finally embed the Firebase core ANE -->
 	<extensionID>com.myflashlab.air.extensions.firebase.core</extensionID>

@@ -77,11 +77,12 @@ function onAuthStateChanged(e:AuthEvents):void
 
 function getUserInfo():void
 {
-	trace("displayName = " + 	FirebaseUser.displayName);
-	trace("email = " + 			FirebaseUser.email);
-	trace("photoUrl = " + 		FirebaseUser.photoUrl);
-	trace("providerId = " + 	FirebaseUser.providerId);
-	trace("userId = " + 		FirebaseUser.userId);
+	trace("displayName = " + 		FirebaseUser.displayName);
+	trace("email = " + 				FirebaseUser.email);
+	trace("photoUrl = " + 			FirebaseUser.photoUrl);
+	trace("providerId = " + 		FirebaseUser.providerId);
+	trace("userId = " + 			FirebaseUser.userId);
+	trace("isEmailVerified = " +	FirebaseUser.isEmailVerified);
 	
 	var userInfoOnProviders:UserInfo;
 	for (var i:int = 0; i < FirebaseUser.providersData.length; i++) 

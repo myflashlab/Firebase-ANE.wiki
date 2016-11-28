@@ -58,10 +58,6 @@ Beside changes you need to make to your manifest .xml file when implementing the
 			Other settings required by the Firebase core or other ANEs...
 		-->
 		
-		<!--iOS 8.0 or higher can support this ANE-->
-		<key>MinimumOSVersion</key>
-		<string>8.0</string>
-		
 		<!-- Required by firebase_messaging.ane -->
 		<key>UIBackgroundModes</key>
 		<array>

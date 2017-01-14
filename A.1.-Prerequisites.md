@@ -12,5 +12,5 @@ Before you begin, you need a few things set up in your environment.
 	- Make sure your .mobileprovision file is renewed after you added APNs to your app settings in Apple console.
 
 **On the Air side**
-* Adobe Air SDK 22+
+* Adobe Air SDK 24+
 * Run on a real device not a simulator.

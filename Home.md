@@ -19,7 +19,6 @@ Moreover, Firebase [pricing plan](https://firebase.google.com/pricing/) is unbel
 * [Remote Config](https://firebase.google.com/docs/remote-config/) Customize your app on the fly 
 * [Crash Reporting](https://firebase.google.com/docs/crash/) Keep your app stable 
 * [Notifications](https://firebase.google.com/docs/notifications/) Engage with users at the right moment 
-* [App Indexing](https://firebase.google.com/docs/app-indexing/) Drive organic search traffic to your app 
 * [Dynamic Links](https://firebase.google.com/docs/dynamic-links/) Send users to the right place inside your app 
 * [Invites](https://firebase.google.com/docs/invites/) Empower your users to share your app 
 * [AdWords](https://firebase.google.com/docs/adwords/) Acquire users with the reach of Google 

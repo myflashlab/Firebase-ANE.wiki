@@ -1,0 +1,2 @@
+## View Dynamic Links Analytics Data ##
+"To help you gauge the effectiveness of your promotions and campaigns, the following Analytics events are automatically logged when you open a short Dynamic Link in your app".... This is well explained in Firebase docs [here](https://firebase.google.com/docs/dynamic-links/analytics).

@@ -125,6 +125,7 @@ Embedding the ANE:
 	-->
 	<extensionID>com.myflashlab.air.extensions.dependency.firebase.common</extensionID>
 	<extensionID>com.myflashlab.air.extensions.dependency.firebase.iid</extensionID>
+	<extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.appinvite</extensionID>
 	<extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.base</extensionID>
 	<extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.basement</extensionID>
 	<extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.tasks</extensionID>

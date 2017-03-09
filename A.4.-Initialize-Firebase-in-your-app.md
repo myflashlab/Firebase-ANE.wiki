@@ -121,7 +121,6 @@ Embedding the ANE:
 	
 	<!-- 
 		Download the dependency ANEs from https://github.com/myflashlab/common-dependencies-ANE
-		These dependencies are not required on the iOS side.
 	-->
 	<extensionID>com.myflashlab.air.extensions.dependency.firebase.common</extensionID>
 	<extensionID>com.myflashlab.air.extensions.dependency.firebase.iid</extensionID>
@@ -130,7 +129,7 @@ Embedding the ANE:
 	<extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.basement</extensionID>
 	<extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.tasks</extensionID>
 	<extensionID>com.myflashlab.air.extensions.dependency.androidSupport</extensionID>
-	<extensionID>com.myflashlab.air.extensions.dependency.overrideAir</extensionID>
+	<extensionID>com.myflashlab.air.extensions.dependency.overrideAir</extensionID> <!-- Required for iOS and Android -->
 	
 	<!-- And finally embed the Firebase core ANE -->
 	<extensionID>com.myflashlab.air.extensions.firebase.core</extensionID>

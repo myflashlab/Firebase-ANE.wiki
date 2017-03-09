@@ -9,6 +9,14 @@ Before adding Invites (or any of the other Firebase child ANEs) to your Adobe Ai
 
 Adding Invites is very similar to other Firebase child ANEs but it is slightly different and that's because Invites is built on top of Dynamic Links. This means that you will not be able to use this ANE unless you have already added Dynamic Links to your app. So, if you are new to firebase, leave this page here and instead go to the [Dynamic Links wiki](https://github.com/myflashlab/Firebase-ANE/wiki/I.-Dynamic-Links) and first make sure you have it all setup and ready. Then, get back here and continue with Invites.
 
+## Add Invites iOS Resources ##
+In the Firebase iOS SDK [you downloaded](https://github.com/myflashlab/Firebase-ANE/blob/master/Dependencies.md), go to ```Invites\Resources``` and copy all the ```*.bundle``` files to the bin folder of your AIR project. (next to your main app's .swf file)
+```
+GINInviteResources.bundle
+GoogleSignIn.bundle
+GPPACLPickerResources.bundle
+```
+
 **AIR manifest .xml file**
 To setup Invites in your app, you first need to setup [Firebase Core](https://github.com/myflashlab/Firebase-ANE/wiki/A.4.-Initialize-Firebase-in-your-app), then you must add changes explained for [Dynamic links](https://github.com/myflashlab/Firebase-ANE/wiki/I.1-Add-Dynamic-links#add-the-analytics-ane-to-your-app). Finally you need to add the following to your manifest to make sure Invites can work correctly in your app:
 

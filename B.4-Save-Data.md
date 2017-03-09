@@ -87,7 +87,7 @@ Using these paths, you can perform simultaneous updates to multiple locations in
 ## Delete data ##
 The simplest way to delete data is to call [removeValue()](http://myflashlab.github.io/asdoc/com/myflashlab/air/extensions/firebase/db/DBReference.html#removeValue()) on a reference to the location of that data.
 
-You can also delete by specifying an empty String ```""``` as the value for ```updateChildren()```. You can use this technique with updateChildren() to delete multiple children in a single API call.
+You can also delete by specifying an empty String ```""``` as the value for ```updateChildren()``` or ```setValue()```. You can use this technique with updateChildren() to delete multiple children in a single API call.
 
 ## Add Listeners for the operations ##
 To know when your data is committed to the Firebase Realtime Database server, you can add a completion listener so you will know if your data has been commited successfully or failed.

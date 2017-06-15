@@ -3,7 +3,7 @@ Firebase Analytics is a free app measurement solution that provides insight on a
 
 At the heart of Firebase is Firebase Analytics, a free and unlimited analytics solution. Analytics integrates across Firebase features and provides you with unlimited reporting for up to 500 distinct events that you can define using the Firebase SDK. Firebase Analytics reports help you understand clearly how your users behave, which enables you to make informed decisions regarding app marketing and performance optimizations.
 
-**IMPORTANT:** Firebase Analytics ANE works on Android ONLY at the moment. Even if you use it on the iOS side, your app will NOT crash. However, no events will be logged on your Firebase console. There is a known bug on the iOS SDK and the Firebase team is working on a fix. You can follow the status of this bug [here](https://github.com/firebase/quickstart-ios/issues/34). As soon as they fix their SDK, we will also update the ANE to make it functional on iOS. As for now, you may enjoy Firebase Analytics on Android.
+**IMPORTANT:** There is a known issue on the Android side. We are upgrading the ANE to see if the problem is fixed or not, anyway, you can track of this issue here: https://github.com/myflashlab/Firebase-ANE/issues/111
 
 ## Key capabilities ##
 Capability | Description

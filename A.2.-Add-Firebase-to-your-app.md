@@ -13,6 +13,6 @@ It's time to add Firebase to your app. To do this you'll need a Firebase project
 	- When prompted, enter your app's bundle ID. It's important to enter the bundle ID your app is using; this can only be set when you add an app to your Firebase project.
 	- At the end, you'll download a ```GoogleService-Info.plist``` file. You can [download this file](http://support.google.com/firebase/answer/7015592) again at any time.
 	
-4. If you haven't done so already, copy the final config files you downloaded from Firebase console to the ```bin``` folder of your Air project. (**Notice:** By the ```bin``` folder, it's meant the folder in your app where your main app ```.swf``` file is. You need to make sure these config files are available in your final ```.apk``` or ```.ipa``` builds.)
+4. If you haven't done so already, copy the final config files you downloaded from Firebase console to the ```bin``` folder of your Air project. (**Notice:** By the ```bin``` folder, it's meant the folder in your app where your main app ```.swf``` file is. These files must be available in this location: ```File.applicationDirectory```. You need to make sure these config files are available in your final ```.apk``` or ```.ipa``` builds.)
 
 **NOTE:** If you have multiple build variants with different package names/bundle IDs defined, each app must be added to your project in Firebase console.

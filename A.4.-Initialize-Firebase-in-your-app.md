@@ -11,7 +11,9 @@ Firebase.init();
 
 **NOTE 2:** The ```Firebase.init();``` method returns a Boolean value which indicates if the ANE has been able to correctly locate the Firebase config files. If you have not yet added the config files to your project, make sure to read [this Wiki](https://github.com/myflashlab/Firebase-ANE/wiki/A.2.-Add-Firebase-to-your-app).
 
-**NOTE 3:** Run your app on a real device not on a simulator.
+**NOTE 3:** If you are trying to enable DynamicLinks in your app, you need to pass ```true``` to the Firebase init method. ```Firebase.init(true);```
+
+**NOTE 4:** Run your app on a real device not on a simulator.
 
 -----------------------
 Before running your app, you should make sure your Air manifest .xml file is configured correctly. The ```firebaseCore.ane``` requires you to configure your manifest file as follow. Other Firebase features may need additional setups which will be explained in their own documentations.
@@ -76,7 +78,6 @@ FOR ANDROID:
             android:permission="com.google.android.c2dm.permission.SEND" >
             <intent-filter>
                 <action android:name="com.google.android.c2dm.intent.RECEIVE" />
-                <action android:name="com.google.android.c2dm.intent.REGISTRATION" />
                 <category android:name="air.com.doitflash.firebaseCore" />
             </intent-filter>
         </receiver>

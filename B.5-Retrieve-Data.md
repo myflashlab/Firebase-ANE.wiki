@@ -26,6 +26,7 @@ You can use the ```VALUE_CHANGED``` listener to read a static [snapshot](http://
 **Important:** The ```VALUE_CHANGED``` listener is called every time data is changed at the specified database reference, including changes to children. To limit the size of your snapshots, attach only at the highest level needed for watching changes. For example, attaching a listener to the root of your database is not recommended.
 
 The following example demonstrates a social blogging application retrieving the details of a post from the database:
+
 ```actionscript
 postReference.addEventListener(DBEvents.VALUE_CHANGED, onDataChange);
 postReference.addEventListener(DBEvents.VALUE_CHANGE_FAILED, onCancelled);
@@ -54,6 +55,7 @@ In this example, we are also listening for ```VALUE_CHANGE_FAILED``` which that 
 
 ## Child events ##
 Child events are triggered in response to specific operations that happen to the children of a node from an operation such as a new child added through the push() method or a child being updated through the updateChildren() method. Each of these together can be useful for listening to changes to a specific node in a database. For example, a social blogging app might use these methods together to monitor activity in the comments of a post, as shown below:
+
 ```actionscript
 ref.addEventListener(DBEvents.CHILD_ADDED, onChildAdded);
 ref.addEventListener(DBEvents.CHILD_CHANGE, onChildChanged);

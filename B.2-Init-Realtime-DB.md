@@ -5,6 +5,7 @@ You can initialize the realtime database by calling ```DB.init();``` As soon as 
 
 ## Write to your database ##
 initialize an instance of your database and reference the location you want to write to.
+
 ```actionscript
 import com.myflashlab.air.extensions.firebase.db.*;
 
@@ -19,6 +20,7 @@ You can save a range of data types to the database this way, including ActionScr
 To make your app data update in realtime, you should add a ```DBEvents.VALUE_CHANGED``` listener to the reference you just created. 
 
 This event is triggered once when the listener is attached and again every time the data changes, including the children. 
+
 ```actionscript
 // Read from the database
 myRef.addEventListener(DBEvents.VALUE_CHANGED, onDataChange);

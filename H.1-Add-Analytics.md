@@ -37,6 +37,12 @@ Beside changes you need to make to your manifest .xml file when implementing the
 					android:name="com.google.android.gms.measurement.AppMeasurementService"
 					android:enabled="true"
 					android:exported="false"/>
+					
+				<service
+                    android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+                    android:permission="android.permission.BIND_JOB_SERVICE"
+                    android:enabled="true"
+                    android:exported="false"/>
 				
 			</application>
 		</manifest>

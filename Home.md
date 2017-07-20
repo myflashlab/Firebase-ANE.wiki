@@ -11,30 +11,27 @@ I believe that the Firebase project is awesome and will help mobile app develope
 
 Moreover, Firebase [pricing plan](https://firebase.google.com/pricing/) is unbelievably generous! You can start with a free plan and upgrade only if your app is a hit. You pay as you go, risk free! Below is the list of all the current services that Firebase provides.
 
-* [Analytics](https://firebase.google.com/docs/analytics/) Reimagine analytics for mobile 
-* [Cloud Messaging (FCM)](https://firebase.google.com/docs/cloud-messaging/) Deliver and receive messages across platforms reliably 
-* [Authentication](https://firebase.google.com/docs/auth/) Reduce friction with robust authentication 
-* [Realtime Database](https://firebase.google.com/docs/database/) Store and sync app data in realtime 
-* [Storage](https://firebase.google.com/docs/storage/) Store files with ease 
-* [Remote Config](https://firebase.google.com/docs/remote-config/) Customize your app on the fly 
-* [Crash Reporting](https://firebase.google.com/docs/crash/) Keep your app stable 
-* [Notifications](https://firebase.google.com/docs/notifications/) Engage with users at the right moment 
-* [Dynamic Links](https://firebase.google.com/docs/dynamic-links/) Send users to the right place inside your app 
-* [Invites](https://firebase.google.com/docs/invites/) Empower your users to share your app 
-* [AdWords](https://firebase.google.com/docs/adwords/) Acquire users with the reach of Google 
-* [Admob](https://firebase.google.com/docs/admob/) Monetize through engaging ads 
+* [Analytics](http://www.myflashlabs.com/product/analytics-firebase-air-native-extension/) Reimagine analytics for mobile 
+* [Cloud Messaging (FCM)](http://www.myflashlabs.com/product/fcm-firebase-air-native-extension/) Deliver and receive messages across platforms reliably 
+* [Authentication](http://www.myflashlabs.com/product/authentication-firebase-air-native-extension/) Reduce friction with robust authentication 
+* [Realtime Database](http://www.myflashlabs.com/product/realtime-database-firebase-air-native-extension/) Store and sync app data in realtime 
+* [Storage](http://www.myflashlabs.com/product/storage-firebase-air-native-extension/) Store files with ease 
+* [Remote Config](http://www.myflashlabs.com/product/remote-config-firebase-air-native-extension/) Customize your app on the fly 
+* [Crash Reporting](http://www.myflashlabs.com/product/crash-firebase-air-native-extension/) Keep your app stable  
+* [Dynamic Links](http://www.myflashlabs.com/product/dynamic-links-firebase-air-native-extension) Send users to the right place inside your app 
+* [Invites](http://www.myflashlabs.com/product/invites-firebase-air-native-extension) Empower your users to share your app 
 
 With the Firebase Air Native Extension, we are providing you with native access to all these Firebase features.
 
 ### Why should I use Firebase? ###
 You will simply save a lot of time and money if you decide to use Firebase. Just do the calculation! Making the decision to use Firebase is entierly up to you. Though, there are a few kinds of questions you might face soon or later when you are learning more about Firebase which I try to answer them in simple words right here:
 
-1. **[GCM is depricated](https://developers.google.com/android/reference/com/google/android/gms/gcm/GoogleCloudMessaging) in favour of FCM. Does that mean that I am forced to move to Firebase?** No, you're not forced! Our [GCM ANE](http://www.myflashlabs.com/product/gcm-ane-adobe-air-native-extension/) will continue to work as Google has said that. If you are using GCM, and you have already setup your server with that, you can continue working with that with no problem.
+1. **[GCM is depricated](https://developers.google.com/android/reference/com/google/android/gms/gcm/GoogleCloudMessaging) in favour of FCM. Does that mean that I am forced to move to Firebase?** No, you're not forced! Our [GCM ANE](http://www.myflashlabs.com/product/gcm-ane-adobe-air-native-extension/) will continue to work as Google has said that. If you are using GCM, and you have already setup your server with that, you can continue working with that with no problem. However, we are selling the GCM ANE anymore nor we would update it anylonger.
 2. **Admob is now part of Firebase. Does it mean that I have to enable the Firebase ANE in my app?** No you don't, we have updated our [Admob ANE](http://www.myflashlabs.com/product/firebase-admob-air-native-extension/) so it can be used with or without Firebase. It's totally optional.
 3. **My app is already online working with my own VPS/dedicated server, can I move to Firebase?** Of course you can! You just need to make sure you are transferring the data correctly to your Firebase database/storage. It can be a hard transition based on how your app works, but it's doable. besides that, you can move only part of your data to Firebase, for example you can move your server side files only to Firebase and leave the database as it is, or vice versa.
 
 ### How should I start using Firebase in my Air app? ###
-Don't be fooled by the long list of features Firebase provides! We have transpiled every Firebase library to ActionScript through our pile of Firebase ANEs. You can use only the ANEs you need. All of our Firebase ANEs will run over the FirebaseCore.ane. For instance, if you wish to use the Firebase Cloud Messaging service, FCM, you would need to embed the Core Firebase ANE first and then embed the FCM ane and then, you will have access to all the features that FCM provides.
+We have transpiled every Firebase library to ActionScript through our pile of Firebase ANEs. You can use only the ANEs you need. All of our Firebase ANEs will run over the FirebaseCore.ane. For instance, if you wish to use the Firebase Cloud Messaging service, FCM, you would need to embed the Core Firebase ANE first and then embed the FCM ane and then, you will have access to all the features that FCM provides.
 
 To begin with, read the [**get started**](https://github.com/myflashlab/Firebase-ANE/wiki/A.-Get-Started) section on the right side of this Wiki page. Also you will enjoy watching this introduction video:  
 

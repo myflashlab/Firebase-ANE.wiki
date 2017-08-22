@@ -8,6 +8,7 @@
 3. [Add the Firebase SDK](https://github.com/myflashlab/Firebase-ANE/wiki/A.3.-Add-the-SDK)
 4. [Init Firebase Core](https://github.com/myflashlab/Firebase-ANE/wiki/A.4.-Initialize-Firebase-in-your-app)
 5. [Available ANEs](https://github.com/myflashlab/Firebase-ANE/wiki/A.5.-Available-ANEs)
+6. [Managing Firebase iid](https://github.com/myflashlab/Firebase-ANE/wiki/A.6.-Managing-Firebase-iid)
 
 ----------------------------
 [Get Started with Realtime Database](https://github.com/myflashlab/Firebase-ANE/wiki/B.-Realtime-Database)

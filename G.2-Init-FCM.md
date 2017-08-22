@@ -75,3 +75,5 @@ function onTokenRefresh(e:FcmEvents):void
 	trace("onTokenRefresh = " + e.token);
 }
 ```
+## Revoke the token ##
+Incase you need to revoke the token or generate a new one, you need to have access to the FirebaseInstanceId API. Please read the information on [this page](https://github.com/myflashlab/Firebase-ANE/wiki/A.6.-Managing-Firebase-iid) to know how you can manage the Firebase iid API.

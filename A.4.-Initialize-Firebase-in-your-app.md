@@ -62,6 +62,14 @@ FOR ANDROID:
 			android:authorities="air.com.doitflash.firebaseCore.firebaseinitprovider"
 			android:exported="false"
 			android:initOrder="100" />
+			
+		<service
+			android:name="com.myflashlab.firebase.core.MyFirebaseInstanceIdService"
+			android:exported="true">
+			<intent-filter>
+				<action android:name="com.google.firebase.INSTANCE_ID_EVENT"/>
+			</intent-filter>
+		</service>
 		
 		<!-- Required by the googlePlayServices_basement.ane -->
 		<meta-data 

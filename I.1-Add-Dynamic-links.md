@@ -99,6 +99,7 @@ Beside changes you need to make to your manifest .xml file when implementing the
 	
 	<!-- To support Firebase DynamicLinks -->
 	<extensionID>com.myflashlab.air.extensions.firebase.dynamicLinks</extensionID>
+	<extensionID>com.myflashlab.air.extensions.dependency.firebase.dynamicLinks</extensionID>
 	
 </extensions>
 ```

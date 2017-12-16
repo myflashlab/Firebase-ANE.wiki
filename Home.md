@@ -14,6 +14,7 @@ Moreover, Firebase [pricing plan](https://firebase.google.com/pricing/) is unbel
 * [Analytics](http://www.myflashlabs.com/product/analytics-firebase-air-native-extension/) Reimagine analytics for mobile 
 * [Cloud Messaging (FCM)](http://www.myflashlabs.com/product/fcm-firebase-air-native-extension/) Deliver and receive messages across platforms reliably 
 * [Authentication](http://www.myflashlabs.com/product/authentication-firebase-air-native-extension/) Reduce friction with robust authentication 
+* [Firestore](http://www.myflashlabs.com/product/firestore-firebase-air-native-extension/) Store and sync app data at global scale
 * [Realtime Database](http://www.myflashlabs.com/product/realtime-database-firebase-air-native-extension/) Store and sync app data in realtime 
 * [Storage](http://www.myflashlabs.com/product/storage-firebase-air-native-extension/) Store files with ease 
 * [Remote Config](http://www.myflashlabs.com/product/remote-config-firebase-air-native-extension/) Customize your app on the fly 

@@ -11,6 +11,25 @@
 6. [Managing Firebase iid](https://github.com/myflashlab/Firebase-ANE/wiki/A.6.-Managing-Firebase-iid)
 
 ----------------------------
+[Get Started with Firestore](https://github.com/myflashlab/Firebase-ANE/wiki/K.-Firestore)
+
+* [Add Firestore ](https://github.com/myflashlab/Firebase-ANE/wiki/K.1-Add-Firestore)
+* [Init Firestore](https://github.com/myflashlab/Firebase-ANE/wiki/K.2-Init-Firestore)
+* [Add Data](https://github.com/myflashlab/Firebase-ANE/wiki/K.3-Add-Data)
+* [Transactions & Batches](https://github.com/myflashlab/Firebase-ANE/wiki/K.4-Transactions-Batched-Writes)
+* [Delete Data](https://github.com/myflashlab/Firebase-ANE/wiki/K.5-Delete-Data)
+* [Manage the Console](https://github.com/myflashlab/Firebase-ANE/wiki/K.6-Manage-With-Console)
+* [Get Data](https://github.com/myflashlab/Firebase-ANE/wiki/K.7-Query-Get-Data)
+* [Get Realtime Updates](https://github.com/myflashlab/Firebase-ANE/wiki/K.7-Query-Get-Realtime-Updates)
+* [Simple and Compound](https://github.com/myflashlab/Firebase-ANE/wiki/K.8-Simple-and-Compound-Queries)
+* [Order and Limit Data](https://github.com/myflashlab/Firebase-ANE/wiki/K.9-Order-and-Limit-Data)
+* [Paginate Data](https://github.com/myflashlab/Firebase-ANE/wiki/K.10-Paginate-with-Query-Cursors)
+* [Manage Indexes](https://github.com/myflashlab/Firebase-ANE/wiki/K.11-Manage-Indexes)
+* [Secure Data](https://github.com/myflashlab/Firebase-ANE/wiki/K.12-Secure-Data)
+* [Offline Data](https://github.com/myflashlab/Firebase-ANE/wiki/K.13-Offline-Data)
+* [Where to Go From Here](https://github.com/myflashlab/Firebase-ANE/wiki/K.14-Where-to-Go-From-Here)
+
+----------------------------
 [Get Started with Realtime Database](https://github.com/myflashlab/Firebase-ANE/wiki/B.-Realtime-Database)
 
 1. [Add Realtime Database](https://github.com/myflashlab/Firebase-ANE/wiki/B.1-Add-Realtime-DB)
@@ -32,6 +51,11 @@
 
 1. [Add Authentication](https://github.com/myflashlab/Firebase-ANE/wiki/D.1-Add-Authentication)
 2. [Init Authentication](https://github.com/myflashlab/Firebase-ANE/wiki/D.2-Init-Authentication)
+3. [Manage Users](https://github.com/myflashlab/Firebase-ANE/wiki/D.3-Manage-Users)
+4. [Phone Number](https://github.com/myflashlab/Firebase-ANE/wiki/D.4-Phone-Number)
+5. [Custom Auth](https://github.com/myflashlab/Firebase-ANE/wiki/D.5-Custome-Auth)
+6. [Anonymous Auth](https://github.com/myflashlab/Firebase-ANE/wiki/D.6-Anonymous-Auth)
+7. [State in Email Actions](https://github.com/myflashlab/Firebase-ANE/wiki/D.7-State-in-Email-Actions)
 
 ----------------------------
 [Get Started with Storage](https://github.com/myflashlab/Firebase-ANE/wiki/E.-Storage)

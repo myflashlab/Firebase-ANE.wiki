@@ -1,0 +1,2 @@
+## Where to go from here ##
+Firestore is a huge library but you'll find it a lot friendly when doing a couple of example-codes provided with this wiki in action. while you do that, make sure you are also reading the original solutions and documentations by Google. [https://firebase.google.com/docs/firestore/solutions/](https://firebase.google.com/docs/firestore/solutions/)

@@ -32,7 +32,12 @@ Pass the user's credentials to the Firebase Authentication SDK | Pass the user's
 
 ## Get started with Firebase Authentication in Adobe Air ##
 * [Add Authentication](https://github.com/myflashlab/Firebase-ANE/wiki/D.1-Add-Authentication)
-* [Init Authentication and manage users](https://github.com/myflashlab/Firebase-ANE/wiki/D.2-Init-Authentication)
+* [Init Authentication](https://github.com/myflashlab/Firebase-ANE/wiki/D.2-Init-Authentication)
+* [Manage Users](https://github.com/myflashlab/Firebase-ANE/wiki/D.3-Manage-Users)
+* [Phone Number](https://github.com/myflashlab/Firebase-ANE/wiki/D.4-Phone-Number)
+* [Custom Authentication](https://github.com/myflashlab/Firebase-ANE/wiki/D.5-Custome-Auth)
+* [Anonymous Authentication](https://github.com/myflashlab/Firebase-ANE/wiki/D.6-Anonymous-Auth)
+* [Passing State in Email Actions](https://github.com/myflashlab/Firebase-ANE/wiki/D.7-State-in-Email-Actions)
 
 --------------------------------------
 **DISCRIMINATION:** Firebase SDKs are developed by Google and they own every copyright to the Firebase "native" projects. However, we have used their "compiled" native SDKs to develop the ActionScript API to be used in Adobe Air mobile projects. Moreover, as far as the documentations, we have copied and when needed has modified the Google documents so it will fit the needs of Adobe Air community. If you wish to see the original documentations in Android/iOS, [visit here](https://firebase.google.com/docs/). But if you are interested to do things in Adobe Air, then you are in the right place.

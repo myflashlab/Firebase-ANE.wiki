@@ -20,7 +20,7 @@ You can use this approach to easily build dynamic links on the fly inside your a
 * call the [build](http://myflashlab.github.io/asdoc/com/myflashlab/air/extensions/firebase/dynamicLinks/DynamicLinksAPi.html#build()) method.
 * The generated dynamic link will be passed through a method call.
 
-Before you can gerenare a dynamic link using the ANE, you need to set ```projectID``` and ```webApiKey```. This information can be found inside your [Firebase Console](https://console.firebase.google.com/project/_/settings/general/).
+Before you can gerenare a dynamic link using the ANE, you need to set ```webApiKey```. This information can be found inside your [Firebase Console](https://console.firebase.google.com/project/_/settings/general/).
 
 ```actionscript
 // init the core first by passing true as an argument so the ANE can prepare itself for dynamic links
@@ -28,7 +28,6 @@ var isConfigFound:Boolean = Firebase.init(true);
 
 if (isConfigFound)
 {
-	Firebase.getConfig().projectID = "fir-proj";
 	Firebase.getConfig().webApiKey = "AIzbSyDvWwo5ATJ3pPl3YG1MHlQsikuodVzdehQ";
 }
 ```

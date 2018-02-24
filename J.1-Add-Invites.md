@@ -31,6 +31,7 @@ To setup Invites in your app, you first need to setup [Firebase Core](https://gi
 		<!-- 
 			Required by firebaseInvites.ane
 			Change google client id to your own. Find it in GoogleService-Info.plist
+			under <key>REVERSED_CLIENT_ID</key> tag
 		-->
 		<key>CFBundleURLTypes</key>
 		<array>

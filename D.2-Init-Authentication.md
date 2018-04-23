@@ -111,6 +111,16 @@ function onCreateNewUserResult(e:AuthEvents):void
 	{
 		trace("new user created successfully");
 
+		if(e.additionalUserInfo)
+		{
+			trace("-------------- additionalUserInfo ------------");
+			trace("providerId: " + e.additionalUserInfo.providerId);
+			trace("username: " + e.additionalUserInfo.username);
+			trace("isNewUser: " + e.additionalUserInfo.isNewUser);
+			trace("profile: " + JSON.stringify(e.additionalUserInfo.profile));
+			trace("----------------------------------------------");
+		}
+
 		/*
 			When a new user is created, it will automatically sign in. That means the
 			AUTH_STATE_CHANGED event will be dispatched which you can use to read user's
@@ -134,7 +144,7 @@ Auth.listener.addEventListener(AuthEvents.SIGN_IN_RESULT, onSignInResult);
 var authProvider:AuthProvider = new AuthProvider();
 
 // decide what kind of credential this authProvider instance will hold
-authProvider.setEmailAuthProvider("email@site.com", "123456");
+authProvider.setEmailPassAuthProvider("email@site.com", "123456");
 
 // and finally feed the Auth.signIn method with the parsed credential info from the authProvider instance.
 Auth.signIn(authProvider.getCredential());
@@ -144,6 +154,16 @@ function onSignInResult(e:AuthEvents):void
 	if(e.result == Auth.RESULT_SUCCESS)
 	{
 		trace("signed in successfully");
+
+		if(e.additionalUserInfo)
+		{
+			trace("-------------- additionalUserInfo ------------");
+			trace("providerId: " + e.additionalUserInfo.providerId);
+			trace("username: " + e.additionalUserInfo.username);
+			trace("isNewUser: " + e.additionalUserInfo.isNewUser);
+			trace("profile: " + JSON.stringify(e.additionalUserInfo.profile));
+			trace("----------------------------------------------");
+		}
 		
 		/*
 			When sign in is successful, the AUTH_STATE_CHANGED event will be dispatched which

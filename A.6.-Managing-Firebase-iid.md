@@ -1,5 +1,5 @@
 ## Managing Firebase Instance ID ##
-Since Firebase ANE V5.1.0 you can have access to the firebase iid API to generate or revoke current instance id. You usually won't need to bother about the iid being used in Firebase because it automatically creates this id for you for example when you are using it in the FCM ANE to send out FCM messages. However, if you really need it in your app, it's available to you from now on.
+From Firebase Core ANE you can have access to the firebase iid API to generate or revoke current instance id. You usually won't need to bother about the iid being used in Firebase because it automatically creates this id for you for example when you are using it in the FCM ANE. However, if you really need it in your app for other purposes, here's how you should do it.
 
 To start playing with the iid API, you must first add the required listeners only after the [Firebase is successfully initialized](https://github.com/myflashlab/Firebase-ANE/wiki/A.4.-Initialize-Firebase-in-your-app).
 

@@ -1,19 +1,23 @@
 ## Initialize Firebase in your app ##
 Initializing Firebase in your Adobe Air project is super easy. First you should import the core Firebase class:
 ```actionscript
-import com.myflashlab.air.extensions.firebase.core.Firebase;
+import com.myflashlab.air.extensions.firebase.core.*;
 ```
 Then, simply call:
 ```actionscript
 Firebase.init();
 ```
-**NOTE 1:** Firebase should be initialized in your app as soon as possible. The best location for initializing the Firebase ANE, is in the constructor function of your app document-class.
+* Firebase must be initialized in your app as soon as possible. The best location for initializing the Firebase ANE, is in the constructor function of your app document-class.
 
-**NOTE 2:** The ```Firebase.init();``` method returns a Boolean value which indicates if the ANE has been able to correctly locate the Firebase config files. If you have not yet added the config files to your project, make sure to read [this Wiki](https://github.com/myflashlab/Firebase-ANE/wiki/A.2.-Add-Firebase-to-your-app).
+* The ```Firebase.init();``` method returns a Boolean value which indicates if the ANE has been able to correctly locate the Firebase config files. If you have not yet added the config files to your project, make sure to read [this Wiki](https://github.com/myflashlab/Firebase-ANE/wiki/A.2.-Add-Firebase-to-your-app).
 
-**NOTE 3:** If you are trying to enable DynamicLinks in your app, you need to pass ```true``` to the Firebase init method. ```Firebase.init(true);```
+* If you are trying to enable DynamicLinks in your app, you need to pass ```true``` to the Firebase init method. ```Firebase.init(true);```
 
-**NOTE 4:** Run your app on a real device not on a simulator.
+* If you want to use the [email link signin]() feature of the FirebaseAuth ANE, you need to have activated the DynamicLinks first.
+
+* If you want to use the phone number authentcation with the FirebaseAuth ANE, you need to have activated the FirebaseMessaging, the FCM, ANE first.
+
+* Run your app on a real device not on a simulator.
 
 -----------------------
 Before running your app, you should make sure your Air manifest .xml file is configured correctly. The ```firebaseCore.ane``` requires you to configure your manifest file as follow. Other Firebase features may need additional setups which will be explained in their own documentations.
@@ -36,7 +40,7 @@ FOR ANDROID:
 	<permission android:name="air.com.doitflash.firebaseCore.permission.C2D_MESSAGE" android:protectionLevel="signature" />
 	<uses-permission android:name="air.com.doitflash.firebaseCore.permission.C2D_MESSAGE" />
 	
-	<application>
+	<application android:name="android.support.multidex.MultiDexApplication">
 		
 		<activity>
 			<intent-filter>

@@ -68,7 +68,7 @@ function onEmailUpdate(e:FirebaseUserEvents):void
 		var authProvider:AuthProvider = new AuthProvider();
 		
 		// decide what kind of credential this authProvider instance will hold
-		authProvider.setEmailAuthProvider("currentemail@example.com", "123456");
+		authProvider.setEmailPassAuthProvider("currentemail@example.com", "123456");
 		
 		// and finally feed FirebaseUser.reauthenticate with the parsed credential info from the authProvider instance.
 		FirebaseUser.reauthenticate(authProvider.getCredential());
@@ -108,7 +108,8 @@ function onSendEmailVerification(e:FirebaseUserEvents):void
 ```
 You can customize the email template that is used in Authentication section of the [Firebase console](https://console.firebase.google.com/), on the Email Templates page. See [Email Templates](https://support.google.com/firebase/answer/7000714) in Firebase Help Center.
 
-It is also possible to pass state via a continue URL to redirect back to the app when sending a verification email:
+It is also possible to pass state via a continue URL to redirect back to the app when sending a verification email. Notice that if you are going to use **ActionCodeSettings**, you must have added the Firebase DynamicLinks ANE to your project first.
+
 ```actionscript
 // make sure you have whitelisted your domain in your firebase console/Authentication section, before trying this.
 var settings:ActionCodeSettings = new ActionCodeSettings("https://example.com/");
@@ -139,7 +140,7 @@ function onPasswordUpdate(e:FirebaseUserEvents):void
 		var authProvider:AuthProvider = new AuthProvider();
 		
 		// decide what kind of credential this authProvider instance will hold
-		authProvider.setEmailAuthProvider("email@example.com", "123456");
+		authProvider.setEmailPassAuthProvider("email@example.com", "123456");
 		
 		// and finally feed FirebaseUser.reauthenticate with the parsed credential info from the authProvider instance.
 		FirebaseUser.reauthenticate(authProvider.getCredential());
@@ -174,7 +175,7 @@ function onPassResetResult(e:AuthEvents):void
 ```
 You can customize the email template that is used in Authentication section of the [Firebase console](https://console.firebase.google.com/), on the Email Templates page. See [Email Templates](https://support.google.com/firebase/answer/7000714) in Firebase Help Center.
 
-It is also possible to pass state via a continue URL to redirect back to the app when sending a password reset email:
+It is also possible to pass state via a continue URL to redirect back to the app when sending a password reset email. Notice that if you are going to use **ActionCodeSettings**, you must have added the Firebase DynamicLinks ANE to your project first.
 ```actionscript
 // make sure you have whitelisted your domain in your firebase console/Authentication section, before trying this.
 var settings:ActionCodeSettings = new ActionCodeSettings("https://example.com/");
@@ -206,7 +207,7 @@ function onDeleteUser(e:FirebaseUserEvents):void
 		var authProvider:AuthProvider = new AuthProvider();
 		
 		// decide what kind of credential this authProvider instance will hold
-		authProvider.setEmailAuthProvider("email@example.com", "123456");
+		authProvider.setEmailPassAuthProvider("email@example.com", "123456");
 		
 		// and finally feed FirebaseUser.reauthenticate with the parsed credential info from the authProvider instance.
 		FirebaseUser.reauthenticate(authProvider.getCredential());
@@ -236,7 +237,7 @@ FirebaseUser.listener.addEventListener(FirebaseUserEvents.REAUTHENTICATE_RESULT,
 var authProvider:AuthProvider = new AuthProvider();
 
 // decide what kind of credential this authProvider instance will hold
-authProvider.setEmailAuthProvider(email, "123456");
+authProvider.setEmailPassAuthProvider(email, "123456");
 
 // and finally feed FirebaseUser.reauthenticate with the parsed credential info from the authProvider instance.
 FirebaseUser.reauthenticate(authProvider.getCredential());

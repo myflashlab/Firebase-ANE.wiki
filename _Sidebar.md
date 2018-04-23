@@ -56,6 +56,7 @@
 5. [Custom Auth](https://github.com/myflashlab/Firebase-ANE/wiki/D.5-Custome-Auth)
 6. [Anonymous Auth](https://github.com/myflashlab/Firebase-ANE/wiki/D.6-Anonymous-Auth)
 7. [State in Email Actions](https://github.com/myflashlab/Firebase-ANE/wiki/D.7-State-in-Email-Actions)
+8. [Email Link Authentication](https://github.com/myflashlab/Firebase-ANE/wiki/D.8-Email-Link-Authentication)
 
 ----------------------------
 [Get Started with Storage](https://github.com/myflashlab/Firebase-ANE/wiki/E.-Storage)

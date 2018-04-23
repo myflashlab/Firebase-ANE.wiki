@@ -1,8 +1,6 @@
 ## Firebase Crash ##
 Crash Reporting creates detailed reports of the errors in your app. Errors are grouped into clusters of similar stack traces and triaged by the severity of impact on your users. In addition to automatic reports, you can log custom events to help capture the steps leading up to a crash.
 
-Crash Reporting is currently in [beta release](https://support.google.com/firebase/answer/7011258) while we resolve some known issues on [Android](https://firebase.google.com/docs/crash/android#known-issues) and [iOS](https://firebase.google.com/docs/crash/ios#known-issues).
-
 ## Key capabilities ##
 Capability | Description
 ------------ | -------------

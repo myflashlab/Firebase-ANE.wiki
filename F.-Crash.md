@@ -1,3 +1,5 @@
+# Firebase Crash is now deprecated. You should consider switching to [Firebase Crashlytics](https://github.com/myflashlab/Firebase-ANE/wiki/L.-Crashlytics). #
+
 ## Firebase Crash ##
 Crash Reporting creates detailed reports of the errors in your app. Errors are grouped into clusters of similar stack traces and triaged by the severity of impact on your users. In addition to automatic reports, you can log custom events to help capture the steps leading up to a crash.
 

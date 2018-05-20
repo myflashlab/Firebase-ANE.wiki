@@ -1,7 +1,7 @@
 [Introduction to Firebase ANEs collection for Adobe Air apps](https://github.com/myflashlab/Firebase-ANE/wiki)  
 
 ----------------------------
-[Get Started with Firebase Core in Air](https://github.com/myflashlab/Firebase-ANE/wiki/A.-Get-Started)
+[Get Started with Firebase Core in AIR](https://github.com/myflashlab/Firebase-ANE/wiki/A.-Get-Started)
 
 1. [Prerequisites](https://github.com/myflashlab/Firebase-ANE/wiki/A.1.-Prerequisites)
 2. [Add Firebase to your app](https://github.com/myflashlab/Firebase-ANE/wiki/A.2.-Add-Firebase-to-your-app)
@@ -69,10 +69,18 @@
 6. [Delete Files](https://github.com/myflashlab/Firebase-ANE/wiki/E.6-Delete-Files)
 
 ----------------------------
-[Get Started with Crash](https://github.com/myflashlab/Firebase-ANE/wiki/F.-Crash)
+[Crash](https://github.com/myflashlab/Firebase-ANE/wiki/F.-Crash) *Deprecated 
 
 1. [Add Crash ANE](https://github.com/myflashlab/Firebase-ANE/wiki/F.1-Add-Crash)
 2. [Init Crash ANE](https://github.com/myflashlab/Firebase-ANE/wiki/F.2-Init-Crash)
+
+----------------------------
+[Get Started with Crashlytics](https://github.com/myflashlab/Firebase-ANE/wiki/L.-Crashlytics) 
+
+1. [Add Crashlytics ANE](https://github.com/myflashlab/Firebase-ANE/wiki/L.1-Add-Crashlytics)
+2. [Test Your Implementation](https://github.com/myflashlab/Firebase-ANE/wiki/L.2-Test-Implementation)
+3. [Customize Crash Reports](https://github.com/myflashlab/Firebase-ANE/wiki/L.3-Customize-Reports)
+4. [Upload .dSYM for iOS apps](https://github.com/myflashlab/Firebase-ANE/wiki/L.4-Upload-Dsym)
 
 ----------------------------
 [Get Started with FCM](https://github.com/myflashlab/Firebase-ANE/wiki/G.-FCM)

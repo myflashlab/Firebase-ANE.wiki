@@ -7,13 +7,12 @@
 Before adding the Authentication (or any of the other Firebase child ANEs) to your Adobe Air app, you need to make sure you have setup the [firebaseCore.ane](https://github.com/myflashlab/Firebase-ANE/wiki/A.3.-Add-the-SDK) correctly in your project. To add the Authentication, you need to add the required ANEs and Frameworks to your project. These dependencies are explained in details in [this document](https://github.com/myflashlab/Firebase-ANE/blob/master/Dependencies.md).
 
 **Air manifest .xml file**
-Beside changes you need to make to your manifest .xml file when implementing the ```firebaseCore.ane``` you need to add the following changes also to make the Auth ANE works properly:
+Beside changes you need to make to your manifest .xml file when implementing the ```firebaseCore.ane``` you need to add the following changes also to make the Auth ANE work properly:
 
 ```xml
 
 <!-- 
-	Add this Activity inside the main <application tag.
-	https://github.com/myflashlab/Firebase-ANE/blob/master/AIR/Main-app.xml#L114-L121
+	Add this Activity inside the main <application tag of your Android section.
 -->
 
 		<!-- Required by firebase_auth.ane -->

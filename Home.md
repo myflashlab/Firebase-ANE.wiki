@@ -4,12 +4,11 @@ Thanks for your interest in our [Firebase Air Native Extension](http://www.myfla
 [In Google words](https://firebase.google.com/docs/), Firebase is:
 >Firebase gives you the tools to develop high-quality apps, grow your user base, and earn more money. We cover the essentials so you can monetize your business and focus on your users. 
 
-If you're not already familiar with Firebase, the description above would seem too abstract, too general. So, let me put it this way, Firebase is one of the most popular replacements for Parse and since [Parse shutdown](http://blog.parse.com/announcements/moving-on/), Google invested hugely on the Firebase project to improve it in the best possible way. The release of Firebase V3.x.x was huge and their main landing page moved from *firebase.com* to *firebase.google.com* with [this announcement from James Tamplin](https://firebase.googleblog.com/2016/05/firebase-expands-to-become-unified-app-platform.html).
-> Firebase is expanding to become a unified app platform for Android, iOS and mobile web development.
+Firebase gives you the tools to develop high-quality apps, grow your user base, and earn more money. It covers the essentials so you can monetize your business and focus on your users.
 
-I believe that the Firebase project is awesome and will help mobile app developers BIG time. It will cut down the amount of time you would spend on setting up server-side logics and besides that, it ensures that your content will always be available to your users as fast as possible. No matter how large your app would grow, your Firebase server-side configuration can also grow with that and you don't have to worry about server costs and setup troubles.
+We believe that the Firebase project is awesome and will help mobile app developers BIG time. It will cut down the amount of time you would spend on setting up server-side logics and besides that, it ensures that your content will always be available to your users as fast as possible. No matter how large your app would grow, your Firebase server-side configuration can also grow with that and you don't have to worry about server costs and setup troubles.
 
-Moreover, Firebase [pricing plan](https://firebase.google.com/pricing/) is unbelievably generous! You can start with a free plan and upgrade only if your app is a hit. You pay as you go, risk free! Below is the list of all the current services that Firebase provides.
+Moreover, Firebase [pricing plan](https://firebase.google.com/pricing/) is unbelievably generous! You can start with a free plan and upgrade only if your app is a hit. You pay as you go, risk free! Below is the list of all the current services which Firebase provides that we have developed AIR Native Extensions for.
 
 * [Analytics](http://www.myflashlabs.com/product/analytics-firebase-air-native-extension/) Reimagine analytics for mobile 
 * [Cloud Messaging (FCM)](http://www.myflashlabs.com/product/fcm-firebase-air-native-extension/) Deliver and receive messages across platforms reliably 
@@ -18,7 +17,7 @@ Moreover, Firebase [pricing plan](https://firebase.google.com/pricing/) is unbel
 * [Realtime Database](http://www.myflashlabs.com/product/realtime-database-firebase-air-native-extension/) Store and sync app data in realtime 
 * [Storage](http://www.myflashlabs.com/product/storage-firebase-air-native-extension/) Store files with ease 
 * [Remote Config](http://www.myflashlabs.com/product/remote-config-firebase-air-native-extension/) Customize your app on the fly 
-* [Crash Reporting](http://www.myflashlabs.com/product/crash-firebase-air-native-extension/) Keep your app stable  
+* [Crashlytics](http://www.myflashlabs.com/product/crashlytics-firebase-air-native-extension/) Keep your app stable  
 * [Dynamic Links](http://www.myflashlabs.com/product/dynamic-links-firebase-air-native-extension) Send users to the right place inside your app 
 * [Invites](http://www.myflashlabs.com/product/invites-firebase-air-native-extension) Empower your users to share your app 
 
@@ -27,16 +26,17 @@ With the Firebase Air Native Extension, we are providing you with native access 
 ### Why should I use Firebase? ###
 You will simply save a lot of time and money if you decide to use Firebase. Just do the calculation! Making the decision to use Firebase is entierly up to you. Though, there are a few kinds of questions you might face soon or later when you are learning more about Firebase which I try to answer them in simple words right here:
 
-1. **[GCM is depricated](https://developers.google.com/android/reference/com/google/android/gms/gcm/GoogleCloudMessaging) in favour of FCM. Does that mean that I am forced to move to Firebase?** No, you're not forced! Our [GCM ANE](http://www.myflashlabs.com/product/gcm-ane-adobe-air-native-extension/) will continue to work as Google has said that. If you are using GCM, and you have already setup your server with that, you can continue working with that with no problem. However, we are selling the GCM ANE anymore nor we would update it anylonger.
+1. **[GCM is depricated](https://developers.google.com/android/reference/com/google/android/gms/gcm/GoogleCloudMessaging) in favour of FCM. Does that mean that I am forced to move to Firebase?** No, you're not forced! Our [GCM ANE](http://www.myflashlabs.com/product/gcm-ane-adobe-air-native-extension/) will continue to work as Google has said that. If you are using GCM, and you have already setup your server with that, you can continue working with that with no problem. However, we don't sell the GCM ANE anymore nor we would update it anylonger.
 2. **Admob is now part of Firebase. Does it mean that I have to enable the Firebase ANE in my app?** No you don't, we have updated our [Admob ANE](http://www.myflashlabs.com/product/firebase-admob-air-native-extension/) so it can be used with or without Firebase. It's totally optional.
 3. **My app is already online working with my own VPS/dedicated server, can I move to Firebase?** Of course you can! You just need to make sure you are transferring the data correctly to your Firebase database/storage. It can be a hard transition based on how your app works, but it's doable. besides that, you can move only part of your data to Firebase, for example you can move your server side files only to Firebase and leave the database as it is, or vice versa.
+4. **We have many users and my app is sometimes slow for server connections, Does Firebase help with that?** Yes, that is one of the main reasons that Firebase was created anyway. It scales automatically no matter how large your audience would be. You don't have to think about CDNs and server farms at all, Firebase infrastructure will take care of all those tasks without you even noticing.
 
 ### How should I start using Firebase in my Air app? ###
 We have transpiled every Firebase library to ActionScript through our pile of Firebase ANEs. You can use only the ANEs you need. All of our Firebase ANEs will run over the FirebaseCore.ane. For instance, if you wish to use the Firebase Cloud Messaging service, FCM, you would need to embed the Core Firebase ANE first and then embed the FCM ane and then, you will have access to all the features that FCM provides.
 
 To begin with, read the [**get started**](https://github.com/myflashlab/Firebase-ANE/wiki/A.-Get-Started) section on the right side of this Wiki page. Also you will enjoy watching this introduction video:  
 
-[![Firebase introduction](https://img.youtube.com/vi/O17OWyx08Cg/0.jpg)](http://www.youtube.com/watch?v=O17OWyx08Cg)
+[![Firebase introduction](https://img.youtube.com/vi/iosNuIdQoy8/0.jpg)](http://www.youtube.com/watch?v=iosNuIdQoy8)
 
 --------------------------------------
 **DISCRIMINATION:** Firebase SDKs are developed by Google and they own every copyright to the Firebase "native" projects. However, we have used their "compiled" native SDKs to develop the ActionScript API to be used in Adobe Air mobile projects. Moreover, as far as the documentations, we have copied and when needed has modified the Google documents so it will fit the needs of Adobe Air community. If you wish to see the original documentations in Android/iOS, [visit here](https://firebase.google.com/docs/). But if you are interested to do things in Adobe Air, then you are in the right place.

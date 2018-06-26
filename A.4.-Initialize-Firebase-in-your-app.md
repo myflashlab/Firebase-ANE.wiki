@@ -93,7 +93,6 @@ FOR ANDROID:
                 <category android:name="air.com.doitflash.firebaseCore" />
             </intent-filter>
         </receiver>
-		<receiver android:name="com.google.firebase.iid.FirebaseInstanceIdInternalReceiver" android:exported="false" />
 		<service android:name="com.google.firebase.iid.FirebaseInstanceIdService" android:exported="true">
             <intent-filter android:priority="-500">
                 <action android:name="com.google.firebase.INSTANCE_ID_EVENT" />

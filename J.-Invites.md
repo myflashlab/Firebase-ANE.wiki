@@ -37,10 +37,10 @@ Handle links in your app | Enable linking directly to the content you want to sh
 Add Share button to your app | When users click a Share button, use the Firebase Invites SDK to set up and open the sharing screen.
 Handle Dynamic Links in your app | To enable your app to receive invitations, when your app opens, use the Dynamic Links SDK to check if a Dynamic Link was passed to it. If so, get the link from the Dynamic Link data and handle the link as necessary. 
 
-## Get started with Firebase Invites in Adobe Air ##
+## Get started with Firebase Invites in AdobeAIR ##
 * [Add Invites to your project](https://github.com/myflashlab/Firebase-ANE/wiki/J.1-Add-Invites)
 * [Send customized invitations](https://github.com/myflashlab/Firebase-ANE/wiki/J.2-Send-Invitation)
 * [Receive invitations](https://github.com/myflashlab/Firebase-ANE/wiki/J.3-Receive-Invitation)
 
 --------------------------------------
-**DISCRIMINATION:** Firebase SDKs are developed by Google and they own every copyright to the Firebase "native" projects. However, we have used their "compiled" native SDKs to develop the ActionScript API to be used in Adobe Air mobile projects. Moreover, as far as the documentations, we have copied and when needed has modified the Google documents so it will fit the needs of Adobe Air community. If you wish to see the original documentations in Android/iOS, [visit here](https://firebase.google.com/docs/). But if you are interested to do things in Adobe Air, then you are in the right place.
+**DISCRIMINATION:** Firebase SDKs are developed by Google and they own every copyright to the Firebase "native" projects. However, we have used their "compiled" native SDKs to develop the ActionScript API to be used in AdobeAIR mobile projects. Moreover, as far as the documentations, we have copied and when needed has modified the Google documents so it will fit the needs of AdobeAIR community. If you wish to see the original documentations in Android/iOS, [visit here](https://firebase.google.com/docs/). But if you are interested to do things in AdobeAIR, then you are in the right place.

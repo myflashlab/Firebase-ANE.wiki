@@ -99,4 +99,4 @@ A Mix message you are sending from your server might look like the following:
 **NOTICE 3**: Make sure you are adding the ```"click_action": "MY_INTENT"``` parameter in your ```notification``` branch. Missing this parameter will prevent notifications from launching your app on the Android side.
 
 
-**we have written a very helpful post about how you can build your own FCM console for sending out FCM messages. You can [find the article here](http://www.myflashlabs.com/send-fcm-messages-server/).**
+**we have written a very helpful post about how you can build your own FCM console for sending out FCM messages. You can [find the article here](https://www.myflashlabs.com/send-fcm-mobile-notification-computer/).**

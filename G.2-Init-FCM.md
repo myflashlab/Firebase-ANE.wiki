@@ -51,10 +51,21 @@ After you made sure that Google Services are available, simply call ```FCM.init(
 ## Access the device registration token ##
 On initial startup of your app, the FCM SDK generates a registration token for the client app instance. If you want to target single devices or create device groups, you'll need to access this token. 
 ```actionscript
-trace("token = " + FCM.getToken());
-```
+FCM.getInstanceId(onTokenReceived);
 
-Although [getToken()](http://myflashlab.github.io/asdoc/com/myflashlab/air/extensions/firebase/fcm/FCM.html#getToken()) returns the FCM token, it might return null if the token is not yet generated. So, you should watch the token changes. Because the token could be rotated after initial startup, you are strongly recommended to retrieve the latest updated registration token.
+function onTokenReceived($token:String, $error:String):void
+{
+	if($error)
+	{
+		trace("onTokenReceived error: " + $error);
+	}
+				
+	if($token)
+	{
+		trace("token: " + $token);
+	}
+}
+```
 
 The registration token may change when: 
 * The app deletes Instance ID

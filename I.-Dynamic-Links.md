@@ -18,7 +18,7 @@ Create Dynamic Links | You can create Dynamic Links programmatically or by using
 Handle Dynamic Links in your app | When your app opens, use the Dynamic Links SDK to check if a Dynamic Link was passed to it. If so, get the link from the Dynamic Link data and handle the link as necessary.
 View analytics data | Track the performance of your Dynamic Links in the Firebase console.
 
-## Get started with Firebase Dynamic Links in Adobe Air ##
+## Get started with Firebase Dynamic Links in AdobeAIR ##
 * [Add DynamicLinks to your project](https://github.com/myflashlab/Firebase-ANE/wiki/I.1-Add-Dynamic-links)
 * [How to initialize DynamicLinks](https://github.com/myflashlab/Firebase-ANE/wiki/I.2-Init-Dynamic-links)
 * [Create Dynamic Links](https://github.com/myflashlab/Firebase-ANE/wiki/I.3-Create-Dynamic-Links)
@@ -26,4 +26,4 @@ View analytics data | Track the performance of your Dynamic Links in the Firebas
 * [View Analytics Data](https://github.com/myflashlab/Firebase-ANE/wiki/I.5-View-Analytics-Data)
 
 --------------------------------------
-**DISCRIMINATION:** Firebase SDKs are developed by Google and they own every copyright to the Firebase "native" projects. However, we have used their "compiled" native SDKs to develop the ActionScript API to be used in Adobe Air mobile projects. Moreover, as far as the documentations, we have copied and when needed has modified the Google documents so it will fit the needs of Adobe Air community. If you wish to see the original documentations in Android/iOS, [visit here](https://firebase.google.com/docs/). But if you are interested to do things in Adobe Air, then you are in the right place.
+**DISCRIMINATION:** Firebase SDKs are developed by Google and they own every copyright to the Firebase "native" projects. However, we have used their "compiled" native SDKs to develop the ActionScript API to be used in AdobeAIR mobile projects. Moreover, as far as the documentations, we have copied and when needed has modified the Google documents so it will fit the needs of AdobeAIR community. If you wish to see the original documentations in Android/iOS, [visit here](https://firebase.google.com/docs/). But if you are interested to do things in AdobeAIR, then you are in the right place.

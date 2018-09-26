@@ -1,1 +1,1 @@
-Before you start to use Remote Config in your Adobe Air app, you should know about the limitations that this SDK has. please make sure to study these limitations being [explained here](https://firebase.google.com/docs/remote-config/parameters).
+Before you start to use Remote Config in your AdobeAIR app, you should know about the limitations that this SDK has. please make sure to study these limitations being [explained here](https://firebase.google.com/docs/remote-config/parameters).

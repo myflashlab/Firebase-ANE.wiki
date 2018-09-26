@@ -1,18 +1,15 @@
-## Connect your Adobe Air app to Firebase ##
+## Connect your AdobeAIR app to Firebase ##
 1. Make sure you are considering the [minimum requirements](https://github.com/myflashlab/Firebase-ANE/wiki/A.1.-Prerequisites) for running Firebase.
 2. [Install the Firebase SDK.](https://github.com/myflashlab/Firebase-ANE/wiki/A.2.-Add-Firebase-to-your-app)
 3. In the [Firebase console](https://firebase.google.com/console/), add your app to your Firebase project. 
 
 ## Add the Storage ANE to your app ##
-Before adding the Storage (or any of the other Firebase child ANEs) to your Adobe Air app, you need to make sure you have setup the [firebaseCore.ane](https://github.com/myflashlab/Firebase-ANE/wiki/A.3.-Add-the-SDK) correctly in your project. To add the Storage, you need to add the required ANEs and Frameworks to your project. These dependencies are explained in details in [this document](https://github.com/myflashlab/Firebase-ANE/blob/master/Dependencies.md).
+Before adding the Storage (or any of the other Firebase child ANEs) to your AdobeAIR app, you need to make sure you have setup the [firebaseCore.ane](https://github.com/myflashlab/Firebase-ANE/wiki/A.3.-Add-the-SDK) correctly in your project. To add the Storage, you need to add the required ANEs and Frameworks to your project. These dependencies are explained in details in [this document](https://github.com/myflashlab/Firebase-ANE/blob/master/Dependencies.md).
 
 **Air manifest .xml file**
 If you have already added ```firebaseCore.ane``` to your manifest .xml file, then you are OK to continue with the Storage. It does not require any extra settings to the manifest. However, you need to make sure you have added the required ANEs:
 
 ```xml
-  <!-- If you wish to download or upload files to or from File.documentsDirectory you will need the below permission on Android -->
-  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
-
   <extensions>
 	
 	<!-- 
@@ -28,7 +25,6 @@ If you have already added ```firebaseCore.ane``` to your manifest .xml file, the
 		These dependencies are not required on the iOS side.
 	-->
 	<extensionID>com.myflashlab.air.extensions.dependency.firebase.storage</extensionID>
-	<extensionID>com.myflashlab.air.extensions.dependency.firebase.storage.common</extensionID>
 	
   </extensions>
 ```

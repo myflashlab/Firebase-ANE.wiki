@@ -7,7 +7,7 @@ Using FCM, you can notify a client app that new email or other data is available
 Capability | Description
 ------------ | -------------
 Send notification messages or data messages | Send notification messages that are displayed to your user. Or send data messages and determine completely what happens in your application code. See [Message types](https://firebase.google.com/docs/cloud-messaging/concept-options.html#notifications_and_data_messages).
-Versatile message targeting | Distribute messages to your client app in any of three ways — to single devices, to groups of devices, or to devices subscribed to topics. 
+Versatile message targeting | Distribute messages to your client app in any of three ways ï¿½ to single devices, to groups of devices, or to devices subscribed to topics. 
 Send messages from client apps (Coming soon) | Send acknowledgments, chats, and other messages from devices back to your server over FCM's reliable and battery-efficient connection channel.
 
 ## How does it work? ##
@@ -22,7 +22,7 @@ Set up the FCM SDK | Set up Firebase and FCM on your app according the setup ins
 Develop your client app | Add message handling, topic subscription logic, or other optional features to your client app. During the development, you can easily send test messages from the Notifications console.
 Develop your app server | Decide which server protocol(s) you want to use to interact with FCM, and add logic to authenticate, build send requests, handle response, and so on. Note that if you want to use upstream messaging from your client applications, you must use XMPP.
 
-## Get started with Firebase FCM in Adobe Air ##
+## Get started with Firebase FCM in AdobeAIR ##
 * [Add FCM ANE to your project](https://github.com/myflashlab/Firebase-ANE/wiki/G.1-Add-FCM)
 * [How to initialize the FCM ANE](https://github.com/myflashlab/Firebase-ANE/wiki/G.2-Init-FCM)
 * [Send your first FCM message](https://github.com/myflashlab/Firebase-ANE/wiki/G.3-First-Message)
@@ -33,4 +33,4 @@ Develop your app server | Decide which server protocol(s) you want to use to int
 * [Understanding the difference between FCM Messages](https://github.com/myflashlab/Firebase-ANE/wiki/G.8-Understanding-FCM-Messages)
 
 --------------------------------------
-**DISCRIMINATION:** Firebase SDKs are developed by Google and they own every copyright to the Firebase "native" projects. However, we have used their "compiled" native SDKs to develop the ActionScript API to be used in Adobe Air mobile projects. Moreover, as far as the documentations, we have copied and when needed has modified the Google documents so it will fit the needs of Adobe Air community. If you wish to see the original documentations in Android/iOS, [visit here](https://firebase.google.com/docs/). But if you are interested to do things in Adobe Air, then you are in the right place.
+**DISCRIMINATION:** Firebase SDKs are developed by Google and they own every copyright to the Firebase "native" projects. However, we have used their "compiled" native SDKs to develop the ActionScript API to be used in AdobeAIR mobile projects. Moreover, as far as the documentations, we have copied and when needed has modified the Google documents so it will fit the needs of AdobeAIR community. If you wish to see the original documentations in Android/iOS, [visit here](https://firebase.google.com/docs/). But if you are interested to do things in AdobeAIR, then you are in the right place.

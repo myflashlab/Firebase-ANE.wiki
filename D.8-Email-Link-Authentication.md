@@ -32,7 +32,7 @@ settings.handleCodeInApp = true; // The sign-in operation has to always be compl
 settings.iOSBundleID = NativeApplication.nativeApplication.applicationID;
 settings.androidPackageName = "air." + NativeApplication.nativeApplication.applicationID;
 settings.androidInstallIfNotAvailable = false;
-settings.androidMinVersion = "12";
+settings.androidMinVersion = "1";
 ```
 To learn more on ActionCodeSettings, refer to the [Passing State in Email Actions section](https://github.com/myflashlab/Firebase-ANE/wiki/D.7-State-in-Email-Actions).
 

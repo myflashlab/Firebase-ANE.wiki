@@ -30,7 +30,7 @@ Set up sign-in methods | For email address and password or phone number sign-in 
 Implement UI flows for your sign-in methods | For email address and password sign-in, implement a flow that prompts users to type their email addresses and passwords. For phone number sign-in, create a flow that prompts users for their phone number, and then for the code from the SMS message they receive. For federated sign-in, implement the flow required by each provider.
 Pass the user's credentials to the Firebase Authentication SDK | Pass the user's email address and password or the OAuth token that was acquired from the federated identity provider to the Firebase Authentication SDK.
 
-## Get started with Firebase Authentication in Adobe Air ##
+## Get started with Firebase Authentication in AdobeAIR ##
 * [Add Authentication](https://github.com/myflashlab/Firebase-ANE/wiki/D.1-Add-Authentication)
 * [Init Authentication](https://github.com/myflashlab/Firebase-ANE/wiki/D.2-Init-Authentication)
 * [Manage Users](https://github.com/myflashlab/Firebase-ANE/wiki/D.3-Manage-Users)
@@ -41,4 +41,4 @@ Pass the user's credentials to the Firebase Authentication SDK | Pass the user's
 * [Email Link Authentication](https://github.com/myflashlab/Firebase-ANE/wiki/D.8-Email-Link-Authentication)
 
 --------------------------------------
-**DISCRIMINATION:** Firebase SDKs are developed by Google and they own every copyright to the Firebase "native" projects. However, we have used their "compiled" native SDKs to develop the ActionScript API to be used in Adobe Air mobile projects. Moreover, as far as the documentations, we have copied and when needed has modified the Google documents so it will fit the needs of Adobe Air community. If you wish to see the original documentations in Android/iOS, [visit here](https://firebase.google.com/docs/). But if you are interested to do things in Adobe Air, then you are in the right place.
+**DISCRIMINATION:** Firebase SDKs are developed by Google and they own every copyright to the Firebase "native" projects. However, we have used their "compiled" native SDKs to develop the ActionScript API to be used in AdobeAIR mobile projects. Moreover, as far as the documentations, we have copied and when needed has modified the Google documents so it will fit the needs of AdobeAIR community. If you wish to see the original documentations in Android/iOS, [visit here](https://firebase.google.com/docs/). But if you are interested to do things in AdobeAIR, then you are in the right place.

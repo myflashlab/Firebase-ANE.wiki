@@ -1,10 +1,10 @@
-## Connect your Adobe Air app to Firebase ##
+## Connect your AdobeAIR app to Firebase ##
 1. Make sure you are considering the [minimum requirements](https://github.com/myflashlab/Firebase-ANE/wiki/A.1.-Prerequisites) for running Firebase.
 2. [Install the Firebase SDK.](https://github.com/myflashlab/Firebase-ANE/wiki/A.2.-Add-Firebase-to-your-app)
 3. In the [Firebase console](https://firebase.google.com/console/), add your app to your Firebase project. 
 
 ## Add the FCM ANE to your app ##
-Before adding the FCM (or any of the other Firebase child ANEs) to your Adobe Air app, you need to make sure you have setup the [firebaseCore.ane](https://github.com/myflashlab/Firebase-ANE/wiki/A.3.-Add-the-SDK) correctly in your project. To add the FCM, you need to add the required ANEs and Frameworks to your project. These dependencies are explained in details in [this document](https://github.com/myflashlab/Firebase-ANE/blob/master/Dependencies.md).
+Before adding the FCM (or any of the other Firebase child ANEs) to your AdobeAIR app, you need to make sure you have setup the [firebaseCore.ane](https://github.com/myflashlab/Firebase-ANE/wiki/A.3.-Add-the-SDK) correctly in your project. To add the FCM, you need to add the required ANEs and Frameworks to your project. These dependencies are explained in details in [this document](https://github.com/myflashlab/Firebase-ANE/blob/master/Dependencies.md).
 
 **AIR manifest .xml file**
 Beside changes you need to make to your manifest .xml file when implementing the ```firebaseCore.ane``` you need to add the following changes also to make the FCM ANE works properly:
@@ -23,11 +23,6 @@ Beside changes you need to make to your manifest .xml file when implementing the
 				<service android:name="com.myflashlab.firebase.fcm.MyFirebaseMessagingService">
 					<intent-filter>
 						<action android:name="com.google.firebase.MESSAGING_EVENT"/>
-					</intent-filter>
-				</service>
-				<service android:name="com.myflashlab.firebase.fcm.MyFirebaseInstanceIDService">
-					<intent-filter>
-						<action android:name="com.google.firebase.INSTANCE_ID_EVENT"/>
 					</intent-filter>
 				</service>
 				<activity 

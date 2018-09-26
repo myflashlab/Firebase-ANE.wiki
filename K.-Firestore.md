@@ -29,7 +29,7 @@ Secure your data | Use Cloud Firestore Security Rules or Identity and Access Man
 Add Data | Create documents and collections in your database. 
 Get Data | Create queries or use realtime listeners to retrieve data from the database.
 
-## Get started with Firestore in Adobe Air ##
+## Get started with Firestore in AdobeAIR ##
 * [Add Firestore to your project](https://github.com/myflashlab/Firebase-ANE/wiki/K.1-Add-Firestore)
 * [Initialize Firestore API](https://github.com/myflashlab/Firebase-ANE/wiki/K.2-Init-Firestore)
 * [Add Data](https://github.com/myflashlab/Firebase-ANE/wiki/K.3-Add-Data)
@@ -47,4 +47,4 @@ Get Data | Create queries or use realtime listeners to retrieve data from the da
 * [Where to Go From Here](https://github.com/myflashlab/Firebase-ANE/wiki/K.14-Where-to-Go-From-Here)
 
 --------------------------------------
-**DISCRIMINATION:** Firebase SDKs are developed by Google and they own every copyright to the Firebase "native" projects. However, we have used their "compiled" native SDKs to develop the ActionScript API to be used in Adobe Air mobile projects. Moreover, as far as the documentations, we have copied and when needed has modified the Google documents so it will fit the needs of Adobe Air community. If you wish to see the original documentations in Android/iOS, [visit here](https://firebase.google.com/docs/). But if you are interested to do things in Adobe Air, then you are in the right place.
+**DISCRIMINATION:** Firebase SDKs are developed by Google and they own every copyright to the Firebase "native" projects. However, we have used their "compiled" native SDKs to develop the ActionScript API to be used in AdobeAIR mobile projects. Moreover, as far as the documentations, we have copied and when needed has modified the Google documents so it will fit the needs of AdobeAIR community. If you wish to see the original documentations in Android/iOS, [visit here](https://firebase.google.com/docs/). But if you are interested to do things in AdobeAIR, then you are in the right place.

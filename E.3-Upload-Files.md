@@ -51,8 +51,20 @@ function onUploadBytesSuccess(e:StorageEvents):void
 {
 	var task:UploadTask = e.currentTarget as UploadTask;
 	
-	// task.metadata contains file metadata such as size, content-type, and download URL.
-	trace("downloadUrl = " + task.downloadUrl);
+	trace("bucket = " + 				task.metadata.bucket);
+	trace("cacheControl = " + 			task.metadata.cacheControl);
+	trace("contentDisposition = " + 	task.metadata.contentDisposition);
+	trace("contentEncoding = " + 		task.metadata.contentEncoding);
+	trace("contentLanguage = " + 		task.metadata.contentLanguage);
+	trace("contentType = " + 			task.metadata.contentType);
+	trace("creationTimeMillis = " + 	new Date(task.metadata.creationTimeMillis).toLocaleString());
+	trace("updatedTimeMillis = " + 		new Date(task.metadata.updatedTimeMillis).toLocaleString());
+	trace("customMetadata = " + 		JSON.stringify(task.metadata.customMetadata));
+	trace("generation = " + 			task.metadata.generation);
+	trace("metadataGeneration = " + 	task.metadata.metadataGeneration);
+	trace("name = " + 					task.metadata.name);
+	trace("path = " + 					task.metadata.path);
+	trace("sizeBytes = " + 				task.metadata.sizeBytes);
 }
 ```
 Because ```putBytes()``` accepts a ```ByteArray```, it requires your app to hold the entire contents of a file in memory at once. Consider using ```putFile()``` to use less memory.
@@ -130,21 +142,15 @@ function onUploadFileProgress(e:StorageEvents):void
 
 function onUploadFileSuccess(e:StorageEvents):void
 {
-	// when the upload task is finished, you can know the download url
-	trace(uploadTask.downloadUrl);
-	
-	// moreover, the metadata object of this reference is also returned:
 	trace("bucket = " + 				uploadTask.metadata.bucket);
 	trace("cacheControl = " + 			uploadTask.metadata.cacheControl);
 	trace("contentDisposition = " + 	uploadTask.metadata.contentDisposition);
 	trace("contentEncoding = " + 		uploadTask.metadata.contentEncoding);
 	trace("contentLanguage = " + 		uploadTask.metadata.contentLanguage);
 	trace("contentType = " + 			uploadTask.metadata.contentType);
-	trace("creationTimeMillis = " + 	uploadTask.metadata.creationTimeMillis);
-	trace("updatedTimeMillis = " + 		uploadTask.metadata.updatedTimeMillis);
-	trace("customMetadata = " + 		uploadTask.metadata.customMetadata);
-	trace("downloadUrl = " + 			uploadTask.metadata.downloadUrl);
-	trace("downloadUrls = " + 			uploadTask.metadata.downloadUrls);
+	trace("creationTimeMillis = " + 	new Date(uploadTask.metadata.creationTimeMillis).toLocaleString());
+	trace("updatedTimeMillis = " + 		new Date(uploadTask.metadata.updatedTimeMillis).toLocaleString());
+	trace("customMetadata = " + 		JSON.stringify(uploadTask.metadata.customMetadata));
 	trace("generation = " + 			uploadTask.metadata.generation);
 	trace("metadataGeneration = " + 	uploadTask.metadata.metadataGeneration);
 	trace("name = " + 					uploadTask.metadata.name);

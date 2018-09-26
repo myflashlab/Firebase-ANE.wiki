@@ -13,14 +13,28 @@ Some things to keep in mind about topics:
 Client apps can subscribe to any existing topic, or they can create a new topic. When a client app subscribes to a new topic name (one that does not already exist for your Firebase project), a new topic of that name is created in FCM and any client can subsequently subscribe to it.
 
 ```actionscript
+FCM.listener.addEventListener(FcmEvents.ON_SUBSCRIBE, onSubscribeResult);
+
 // It will take 24 hours before you can see this topic on the Firebase console
 FCM.subscribeToTopic("news");
+
+private function onSubscribeResult(e:FcmEvents):void
+{
+	trace("subscribe to topic " + e.topic + ": " + e.isSuccessful);
+}
 ```
 
 To unsubscribe, the client app calls Firebase Cloud Messaging [unsubscribeFromTopic()](http://myflashlab.github.io/asdoc/com/myflashlab/air/extensions/firebase/fcm/FCM.html#unsubscribeFromTopic()) with the topic name.
 
 ```actionscript
+FCM.listener.addEventListener(FcmEvents.ON_UNSUBSCRIBE, onUnsubscribeResult);
+
 FCM.unsubscribeFromTopic("news");
+
+private function onUnsubscribeResult(e:FcmEvents):void
+{
+	trace("unsubscribe to topic " + e.topic + ": " + e.isSuccessful);
+}
 ```
 
 **NOTICE:** When a new topic is created, you will not see that topic in your Firebase console sooner than 24 hours! If you need to check the availability of the newly created topic, you need to send a GET request to ```https://iid.googleapis.com/iid/info/TOKEN_ID?details=true``` replacing the ```TOKEN_ID``` with the String you received from the ```FCM.getToken()``` method. While calling the above request, you need to send the following header also:

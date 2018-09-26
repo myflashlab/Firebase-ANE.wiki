@@ -6,7 +6,6 @@ To start playing with the iid API, you must first add the required listeners onl
 ```actionscript
 Firebase.iid.addEventListener(FirebaseEvents.IID_TOKEN, onIdTokenReceived);
 Firebase.iid.addEventListener(FirebaseEvents.IID_ID, onIdReceived);
-Firebase.iid.addEventListener(FirebaseEvents.IID_TOKEN_REFRESH, onIdTokenRefresh);
 
 private function onIdTokenReceived(e:FirebaseEvents):void
 {
@@ -17,20 +16,7 @@ private function onIdReceived(e:FirebaseEvents):void
 {
 	trace("iid id = "+e.iidID);
 }
-
-private function onIdTokenRefresh(e:FirebaseEvents):void
-{
-	trace(">>>>> onIdTokenRefresh");
-	Firebase.iid.getToken();
-}
 ```
-
-The above listeners will let you listen to possible events related to iid. One thing you you should notice is that ```FirebaseEvents.IID_TOKEN_REFRESH``` won't happen often. it usually at the following incidents: 
-
-* App deletes Instance ID
-* App is restored on a new device
-* User uninstalls/reinstall the app
-* User clears app data
 
 To delete and regenerate the iid again, use the following methods:
 
@@ -55,6 +41,6 @@ Firebase.iid.getID();
 	maybe due to a previous call to deleteIID(), a new token will be
 	generated and returned.
 */
-Firebase.iid.getToken();
+Firebase.iid.getInstanceId();
 ```
 For more advanced usages of the iid API, refer to the [asdoc here](http://myflashlab.github.io/asdoc/com/myflashlab/air/extensions/firebase/core/FirebaseInstanceId.html#getToken()).

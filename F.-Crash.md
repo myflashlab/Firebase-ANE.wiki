@@ -20,9 +20,9 @@ Add custom logs | Custom log messages supplement the details automatically sent 
 ## User privacy ##
 [Firebase Crash Reporting does not itself collect any personally identifiable information...](https://firebase.google.com/docs/crash/#user_privacy)
 
-## Get started with Firebase Crash in Adobe Air ##
+## Get started with Firebase Crash in AdobeAIR ##
 * [Add Crash ANE to your project](https://github.com/myflashlab/Firebase-ANE/wiki/F.1-Add-Crash)
 * [How to work with the Crash ANE](https://github.com/myflashlab/Firebase-ANE/wiki/F.2-Init-Crash)
 
 --------------------------------------
-**DISCRIMINATION:** Firebase SDKs are developed by Google and they own every copyright to the Firebase "native" projects. However, we have used their "compiled" native SDKs to develop the ActionScript API to be used in Adobe Air mobile projects. Moreover, as far as the documentations, we have copied and when needed has modified the Google documents so it will fit the needs of Adobe Air community. If you wish to see the original documentations in Android/iOS, [visit here](https://firebase.google.com/docs/). But if you are interested to do things in Adobe Air, then you are in the right place.
+**DISCRIMINATION:** Firebase SDKs are developed by Google and they own every copyright to the Firebase "native" projects. However, we have used their "compiled" native SDKs to develop the ActionScript API to be used in AdobeAIR mobile projects. Moreover, as far as the documentations, we have copied and when needed has modified the Google documents so it will fit the needs of AdobeAIR community. If you wish to see the original documentations in Android/iOS, [visit here](https://firebase.google.com/docs/). But if you are interested to do things in AdobeAIR, then you are in the right place.

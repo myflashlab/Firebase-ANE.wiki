@@ -12,8 +12,8 @@ trace("isEmailVerified = " +		FirebaseUser.isEmailVerified);
 
 if(FirebaseUser.metadata)
 {
-	trace("creationTime = " + 	FirebaseUser.metadata.creationTime);
-	trace("lastSignInTime = " + 	FirebaseUser.metadata.lastSignInTime);
+	trace("creationTime = " + 	new Date(FirebaseUser.metadata.creationTime).toLocaleString());
+	trace("lastSignInTime = " + 	new Date(FirebaseUser.metadata.lastSignInTime).toLocaleString());
 }
 
 var userInfoOnProviders:UserInfo;

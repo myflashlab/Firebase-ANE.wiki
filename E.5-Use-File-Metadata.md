@@ -32,8 +32,6 @@ function onMetadataSuccess(e:StorageEvents):void
 	trace("creationTimeMillis = " + 	e.metadata.creationTimeMillis);
 	trace("updatedTimeMillis = " + 		e.metadata.updatedTimeMillis);
 	trace("customMetadata = " + 		e.metadata.customMetadata);
-	trace("downloadUrl = " + 			e.metadata.downloadUrl);
-	trace("downloadUrls = " + 			e.metadata.downloadUrls);
 	trace("generation = " + 			e.metadata.generation);
 	trace("metadataGeneration = " + 	e.metadata.metadataGeneration);
 	trace("name = " + 					e.metadata.name);

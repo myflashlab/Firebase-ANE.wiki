@@ -1,5 +1,5 @@
 ## Initialize Firebase in your app ##
-Initializing Firebase in your Adobe Air project is super easy. First you should import the core Firebase class:
+Initializing Firebase in your AdobeAIR project is super easy. First you should import the core Firebase package:
 ```actionscript
 import com.myflashlab.air.extensions.firebase.core.*;
 ```
@@ -13,7 +13,7 @@ Firebase.init();
 
 * If you are trying to enable DynamicLinks in your app, you need to pass ```true``` to the Firebase init method. ```Firebase.init(true);```
 
-* If you want to use the [email link signin]() feature of the FirebaseAuth ANE, you need to have activated the DynamicLinks first.
+* FirebaseAuth ANE, has many APIs based on DynamicLinks and Invites ANEs. To avoid unpredicted errors, implement DynamicLinks and Invites to your app prior to implementing the Auth ANE.
 
 * If you want to use the phone number authentcation with the FirebaseAuth ANE, you need to have activated the FirebaseMessaging, the FCM, ANE first.
 
@@ -32,13 +32,15 @@ FOR ANDROID:
 	<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
     <uses-permission android:name="android.permission.WAKE_LOCK"/>
 	
+	<uses-sdk android:targetSdkVersion="26" />
+	
 	<!-- 
 		Required by firebase_iid.ane 
-		Change "air.com.doitflash.firebaseCore" to your own app package name
+		Change "[YOUR_APP_PACKAGE_NAME]" to your own app package name
 	-->
 	<uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
-	<permission android:name="air.com.doitflash.firebaseCore.permission.C2D_MESSAGE" android:protectionLevel="signature" />
-	<uses-permission android:name="air.com.doitflash.firebaseCore.permission.C2D_MESSAGE" />
+	<permission android:name="[YOUR_APP_PACKAGE_NAME].permission.C2D_MESSAGE" android:protectionLevel="signature" />
+	<uses-permission android:name="[YOUR_APP_PACKAGE_NAME].permission.C2D_MESSAGE" />
 	
 	<application android:name="android.support.multidex.MultiDexApplication">
 		
@@ -52,28 +54,58 @@ FOR ANDROID:
 				<category android:name="android.intent.category.BROWSABLE" />
 				<category android:name="android.intent.category.DEFAULT" />
 				
-				<!-- Change "air.com.doitflash.firebaseCore" to your own app package name -->
-				<data android:scheme="air.com.doitflash.firebaseCore" />
+				<!-- Change "[YOUR_APP_PACKAGE_NAME]" to your own app package name -->
+				<data android:scheme="[YOUR_APP_PACKAGE_NAME]" />
 			</intent-filter>
 		</activity>
+
+		<!-- Required by the firebase_analyticsImpl.ane & firebase-analytics.ane -->
+        <receiver
+            android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+            android:enabled="true"
+            android:exported="false"/>
+        <service
+            android:name="com.google.android.gms.measurement.AppMeasurementService"
+            android:enabled="true"
+            android:exported="false"/>
+        <service
+            android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+            android:enabled="true"
+            android:exported="false"
+            android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver
+            android:name="com.google.android.gms.measurement.AppMeasurementInstallReferrerReceiver"
+            android:enabled="true"
+            android:exported="true"
+            android:permission="android.permission.INSTALL_PACKAGES">
+            <intent-filter>
+                <action android:name="com.android.vending.INSTALL_REFERRER"/>
+            </intent-filter>
+        </receiver>
 		
 		<!-- 
 			Required by the firebase_common.ane 
-			Change "air.com.doitflash.firebaseCore" to your own app package name
+			Change "[YOUR_APP_PACKAGE_NAME]" to your own app package name
 		-->
 		<provider
 			android:name="com.google.firebase.provider.FirebaseInitProvider"
-			android:authorities="air.com.doitflash.firebaseCore.firebaseinitprovider"
+			android:authorities="[YOUR_APP_PACKAGE_NAME].firebaseinitprovider"
 			android:exported="false"
 			android:initOrder="100" />
 			
-		<service
-			android:name="com.myflashlab.firebase.core.MyFirebaseInstanceIdService"
-			android:exported="true">
-			<intent-filter>
-				<action android:name="com.google.firebase.INSTANCE_ID_EVENT"/>
-			</intent-filter>
-		</service>
+		<service android:name="com.google.firebase.components.ComponentDiscoveryService">
+
+            <!-- Required by firebase_iid.ane -->
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.iid.Registrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+
+            <!-- Required by firebase_measurementConnectorImpl.ane -->
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+
+        </service>
 		
 		<!-- Required by the googlePlayServices_basement.ane -->
 		<meta-data 
@@ -82,7 +114,7 @@ FOR ANDROID:
 		
 		<!-- 
 			Required by firebase_iid.ane 
-			Change "air.com.doitflash.firebaseCore" to your own app package name
+			Change "[YOUR_APP_PACKAGE_NAME]" to your own app package name
 		-->
 		<receiver
             android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
@@ -90,7 +122,7 @@ FOR ANDROID:
             android:permission="com.google.android.c2dm.permission.SEND" >
             <intent-filter>
                 <action android:name="com.google.android.c2dm.intent.RECEIVE" />
-                <category android:name="air.com.doitflash.firebaseCore" />
+                <category android:name="[YOUR_APP_PACKAGE_NAME]" />
             </intent-filter>
         </receiver>
 		<service android:name="com.google.firebase.iid.FirebaseInstanceIdService" android:exported="true">
@@ -131,20 +163,26 @@ Embedding the ANE:
 -->
   <extensions>
 	
-	<!-- 
-		Download the dependency ANEs from https://github.com/myflashlab/common-dependencies-ANE
-	-->
-	<extensionID>com.myflashlab.air.extensions.dependency.firebase.common</extensionID>
-	<extensionID>com.myflashlab.air.extensions.dependency.firebase.iid</extensionID>
-	<extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.appinvite</extensionID>
-	<extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.base</extensionID>
-	<extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.basement</extensionID>
-	<extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.tasks</extensionID>
-	<extensionID>com.myflashlab.air.extensions.dependency.androidSupport</extensionID>
-	<extensionID>com.myflashlab.air.extensions.dependency.overrideAir</extensionID> <!-- Required for iOS and Android -->
-	
-	<!-- And finally embed the Firebase core ANE -->
-	<extensionID>com.myflashlab.air.extensions.firebase.core</extensionID>
+	<!-- FirebaseCore ANE -->
+    <extensionID>com.myflashlab.air.extensions.firebase.core</extensionID>
+
+    <!-- Dependency ANEs for FirebaseCore -->
+    <extensionID>com.myflashlab.air.extensions.dependency.overrideAir</extensionID>
+    <extensionID>com.myflashlab.air.extensions.dependency.androidSupport.arch</extensionID>
+    <extensionID>com.myflashlab.air.extensions.dependency.androidSupport.core</extensionID>
+    <extensionID>com.myflashlab.air.extensions.dependency.androidSupport.v4</extensionID>
+    <extensionID>com.myflashlab.air.extensions.dependency.firebase.analytics</extensionID>
+    <extensionID>com.myflashlab.air.extensions.dependency.firebase.analytics.impl</extensionID>
+    <extensionID>com.myflashlab.air.extensions.dependency.firebase.common</extensionID>
+    <extensionID>com.myflashlab.air.extensions.dependency.firebase.iid</extensionID>
+    <extensionID>com.myflashlab.air.extensions.dependency.firebase.measurement.connector</extensionID>
+    <extensionID>com.myflashlab.air.extensions.dependency.firebase.measurement.connector.impl</extensionID>
+    <extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.ads</extensionID>
+    <extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.base</extensionID>
+    <extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.basement</extensionID>
+    <extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.measurementBase</extensionID>
+    <extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.stats</extensionID>
+    <extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.tasks</extensionID>
 	
   </extensions>
 -->

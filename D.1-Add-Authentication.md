@@ -67,6 +67,7 @@ Before adding the Authentication (or any of the other Firebase child ANEs) to yo
 		These dependencies are not required on the iOS side.
 	-->
 	<extensionID>com.myflashlab.air.extensions.dependency.firebase.auth</extensionID>
+	<extensionID>com.myflashlab.air.extensions.dependency.gson</extensionID>
 	
   </extensions>
 ```

@@ -49,6 +49,7 @@ Beside changes you need to make to your manifest .xml file when implementing the
 	<extensionID>com.myflashlab.air.extensions.dependency.firebase.database.collection</extensionID>
 	<extensionID>com.myflashlab.air.extensions.dependency.firebase.firestore</extensionID>
 	<extensionID>com.myflashlab.air.extensions.dependency.firebase.addons</extensionID>
+	<extensionID>com.myflashlab.air.extensions.dependency.gson</extensionID>
 	
   </extensions>
 ```

@@ -68,6 +68,7 @@ Before adding the Authentication (or any of the other Firebase child ANEs) to yo
 	-->
 	<extensionID>com.myflashlab.air.extensions.dependency.firebase.auth</extensionID>
 	<extensionID>com.myflashlab.air.extensions.dependency.gson</extensionID>
+	<extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.flags</extensionID>
 	
   </extensions>
 ```

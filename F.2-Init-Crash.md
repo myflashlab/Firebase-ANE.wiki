@@ -1,4 +1,4 @@
-# Firebase Crash is now deprecated. You should consider switching to [Firebase Crashlytics](https://github.com/myflashlab/Firebase-ANE/wiki/L.-Crashlytics). #
+# Firebase Crash is now deprecated. Use [Firebase Crashlytics](https://github.com/myflashlab/Firebase-ANE/wiki/L.-Crashlytics) instead. #
 
 ## Initialize Firebase Crash ##
 [firebaseCrash.ane](http://www.myflashlabs.com/product/crash-firebase-air-native-extension/) is automatically initialized as soon as your implement the ANE and its dependencies/Frameworks.

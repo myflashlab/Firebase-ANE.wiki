@@ -25,21 +25,29 @@ var value:String = RemoteConfig.getValue("first_key", RemoteConfig.AS_STRING) as
 * To make fetched parameter values available to your app, call the [activateFetched()](http://myflashlab.github.io/asdoc/com/myflashlab/air/extensions/firebase/remoteConfig/RemoteConfig.html#activateFetched()) method.
 
 ```actionscript
-RemoteConfig.listener.addEventListener(RemoteConfigEvents.FETCH_RESULT, onFetched);
-
-function onFetched(e:RemoteConfigEvents):void
+var cacheExpiration:Number = 3600; // 3600 seconds means 1 hour			
+trace("isDeveloperModeEnabled = " + RemoteConfig.isDeveloperModeEnabled);
+				
+if (RemoteConfig.isDeveloperModeEnabled)
 {
-	if (e.result == 1)
+	// If in developer mode cacheExpiration is set to 0 so each fetch will retrieve values from the server.
+	cacheExpiration = 0;
+}
+				
+RemoteConfig.fetch(cacheExpiration, function ($error:Error):void
+{
+	if($error)
 	{
-		// When you fetch the new information from server, you can activate them 
-		// anytime you think is appropriate in your app
-		RemoteConfig.activateFetched();
+		trace($error.message);
 	}
 	else
 	{
-		trace("onFetched was NOT successfull");
+		trace("Fetch was successful, Now, let's call RemoteConfig.activateFetched() to activate the new data");
+						
+		// When you fetch the new information from server, you can activate them anytime you think is appropriate in your app
+		RemoteConfig.activateFetched();
 	}
-}
+});
 ```
 
 Because these updated parameter values affect the behavior and appearance of your app, you should activate the fetched values at a time that ensures a smooth experience for your user, such as the next time that the user opens your app.

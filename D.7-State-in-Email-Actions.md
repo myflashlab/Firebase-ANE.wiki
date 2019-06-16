@@ -37,6 +37,7 @@ var url:String = "https://www.example.com/?email=" + userEmail;
 
 // pass the continueUrl to ActionCodeSettings
 var settings:ActionCodeSettings = new ActionCodeSettings(url);
+settings.dynamicLinkDomain = "yourURLPrefix.page.link";
 settings.handleCodeInApp = true;
 settings.androidPackageName = "air.com.example.app"; // if not manually set, it will be set automatically
 settings.androidInstallIfNotAvailable = true;

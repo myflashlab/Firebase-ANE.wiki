@@ -1,4 +1,4 @@
-# Firebase Crash is now deprecated. You should consider switching to [Firebase Crashlytics](https://github.com/myflashlab/Firebase-ANE/wiki/L.-Crashlytics). #
+# Firebase Crash is now deprecated. Use [Firebase Crashlytics](https://github.com/myflashlab/Firebase-ANE/wiki/L.-Crashlytics) instead. #
 
 ## Connect your AdobeAIR app to Firebase ##
 1. Make sure you are considering the [minimum requirements](https://github.com/myflashlab/Firebase-ANE/wiki/A.1.-Prerequisites) for running Firebase.
@@ -8,7 +8,7 @@
 ## Add the Crash ANE to your app ##
 Before adding the Crash (or any of the other Firebase child ANEs) to your AdobeAIR app, you need to make sure you have setup the [firebaseCore.ane](https://github.com/myflashlab/Firebase-ANE/wiki/A.3.-Add-the-SDK) correctly in your project. To add the Crash, you need to add the required ANEs and Frameworks to your project. These dependencies are explained in details in [this document](https://github.com/myflashlab/Firebase-ANE/blob/master/Dependencies.md).
 
-**Air manifest .xml file**
+**Air manifest .xml file**  
 If you have already added ```firebaseCore.ane``` to your manifest .xml file, then you are OK to continue with the Crash ANE. It does not require any extra settings to the manifest. However, you need to make sure you have added the required ANEs:
 
 ```xml

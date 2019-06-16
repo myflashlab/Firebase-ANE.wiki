@@ -13,14 +13,14 @@ Firebase.init();
 
 * If you are trying to enable DynamicLinks in your app, you need to pass ```true``` to the Firebase init method. ```Firebase.init(true);```
 
-* FirebaseAuth ANE, has many APIs based on DynamicLinks and Invites ANEs. To avoid unpredicted errors, implement DynamicLinks and Invites to your app prior to implementing the Auth ANE.
+* FirebaseAuth ANE, has many APIs based on DynamicLinks ANE. To avoid unpredicted errors, implement DynamicLinks to your app prior to implementing the Auth ANE.
 
-* If you want to use the phone number authentcation with the FirebaseAuth ANE, you need to have activated the FirebaseMessaging, the FCM, ANE first.
+* If you want to use the phone number authentcation with the FirebaseAuth ANE, you need to have activated the FCM ANE first.
 
 * Run your app on a real device not on a simulator.
 
 -----------------------
-Before running your app, you should make sure your Air manifest .xml file is configured correctly. The ```firebaseCore.ane``` requires you to configure your manifest file as follow. Other Firebase features may need additional setups which will be explained in their own documentations.
+Before running your app, you should make sure your AIR manifest .xml file is configured correctly. The ```firebaseCore.ane``` requires you to configure your manifest file as follow. Other Firebase features may need additional setups which will be explained in their own documentations.
 
 ```xml
 <!--
@@ -28,20 +28,18 @@ FOR ANDROID:
 -->
 <manifest android:installLocation="auto">
 	
-	<uses-permission android:name="android.permission.INTERNET" />
+	<uses-permission android:name="android.permission.INTERNET"/>
 	<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
     <uses-permission android:name="android.permission.WAKE_LOCK"/>
+	<uses-sdk android:targetSdkVersion="26"/>
 	
-	<uses-sdk android:targetSdkVersion="26" />
+	<!-- Required by the googlePlayServices_measurementBase.ane -->
+    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+
+    <!-- Required by firebase_iid.ane -->
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
 	
-	<!-- 
-		Required by firebase_iid.ane 
-		Change "[YOUR_APP_PACKAGE_NAME]" to your own app package name
-	-->
-	<uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
-	<permission android:name="[YOUR_APP_PACKAGE_NAME].permission.C2D_MESSAGE" android:protectionLevel="signature" />
-	<uses-permission android:name="[YOUR_APP_PACKAGE_NAME].permission.C2D_MESSAGE" />
-	
+    <!-- Activate multidex for older Android support -->
 	<application android:name="android.support.multidex.MultiDexApplication">
 		
 		<activity>
@@ -59,20 +57,11 @@ FOR ANDROID:
 			</intent-filter>
 		</activity>
 
-		<!-- Required by the firebase_analyticsImpl.ane & firebase-analytics.ane -->
+		<!-- Required by the googlePlayServices_measurementBase.ane -->
         <receiver
             android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
             android:enabled="true"
             android:exported="false"/>
-        <service
-            android:name="com.google.android.gms.measurement.AppMeasurementService"
-            android:enabled="true"
-            android:exported="false"/>
-        <service
-            android:name="com.google.android.gms.measurement.AppMeasurementJobService"
-            android:enabled="true"
-            android:exported="false"
-            android:permission="android.permission.BIND_JOB_SERVICE"/>
         <receiver
             android:name="com.google.android.gms.measurement.AppMeasurementInstallReferrerReceiver"
             android:enabled="true"
@@ -82,8 +71,20 @@ FOR ANDROID:
                 <action android:name="com.android.vending.INSTALL_REFERRER"/>
             </intent-filter>
         </receiver>
+        <service
+            android:name="com.google.android.gms.measurement.AppMeasurementService"
+            android:enabled="true"
+            android:exported="false"/>
+        <service
+            android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+            android:enabled="true"
+            android:exported="false"
+            android:permission="android.permission.BIND_JOB_SERVICE"/>
 		
-		<!-- 
+		<!-- Required by googlePlayServices_basement.ane -->
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+
+        <!-- 
 			Required by the firebase_common.ane 
 			Change "[YOUR_APP_PACKAGE_NAME]" to your own app package name
 		-->
@@ -93,41 +94,34 @@ FOR ANDROID:
 			android:exported="false"
 			android:initOrder="100" />
 			
-		<service android:name="com.google.firebase.components.ComponentDiscoveryService">
+		<service android:name="com.google.firebase.components.ComponentDiscoveryService" android:exported="false">
 
             <!-- Required by firebase_iid.ane -->
             <meta-data
                 android:name="com.google.firebase.components:com.google.firebase.iid.Registrar"
                 android:value="com.google.firebase.components.ComponentRegistrar"/>
 
-            <!-- Required by firebase_measurementConnectorImpl.ane -->
+            <!-- Required by googlePlayServices_measurementBase.ane -->
             <meta-data
                 android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
                 android:value="com.google.firebase.components.ComponentRegistrar"/>
 
         </service>
-		
-		<!-- Required by the googlePlayServices_basement.ane -->
-		<meta-data 
-			android:name="com.google.android.gms.version" 
-			android:value="@integer/google_play_services_version" />
-		
-		<!-- 
-			Required by firebase_iid.ane 
-			Change "[YOUR_APP_PACKAGE_NAME]" to your own app package name
-		-->
-		<receiver
+
+        <!-- Required by firebase_iid.ane -->
+        <receiver
             android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
             android:exported="true"
-            android:permission="com.google.android.c2dm.permission.SEND" >
+            android:permission="com.google.android.c2dm.permission.SEND">
             <intent-filter>
-                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
-                <category android:name="[YOUR_APP_PACKAGE_NAME]" />
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
             </intent-filter>
         </receiver>
-		<service android:name="com.google.firebase.iid.FirebaseInstanceIdService" android:exported="true">
+        <service
+            android:name="com.google.firebase.iid.FirebaseInstanceIdService"
+            android:exported="true">
             <intent-filter android:priority="-500">
-                <action android:name="com.google.firebase.INSTANCE_ID_EVENT" />
+                <action android:name="com.google.firebase.INSTANCE_ID_EVENT"/>
             </intent-filter>
         </service>
 		
@@ -148,9 +142,9 @@ FOR iOS:
 -->
 	<InfoAdditions>
 		
-		<!--iOS 8.0 or higher can support this ANE-->
+		<!--iOS 10.0 or higher can support this ANE-->
 		<key>MinimumOSVersion</key>
-		<string>8.0</string>
+		<string>10.0</string>
 		
 	</InfoAdditions>
 	
@@ -168,21 +162,19 @@ Embedding the ANE:
 
     <!-- Dependency ANEs for FirebaseCore -->
     <extensionID>com.myflashlab.air.extensions.dependency.overrideAir</extensionID>
-    <extensionID>com.myflashlab.air.extensions.dependency.androidSupport.arch</extensionID>
-    <extensionID>com.myflashlab.air.extensions.dependency.androidSupport.core</extensionID>
-    <extensionID>com.myflashlab.air.extensions.dependency.androidSupport.v4</extensionID>
-    <extensionID>com.myflashlab.air.extensions.dependency.firebase.analytics</extensionID>
-    <extensionID>com.myflashlab.air.extensions.dependency.firebase.analytics.impl</extensionID>
-    <extensionID>com.myflashlab.air.extensions.dependency.firebase.common</extensionID>
-    <extensionID>com.myflashlab.air.extensions.dependency.firebase.iid</extensionID>
-    <extensionID>com.myflashlab.air.extensions.dependency.firebase.measurement.connector</extensionID>
-    <extensionID>com.myflashlab.air.extensions.dependency.firebase.measurement.connector.impl</extensionID>
-    <extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.ads</extensionID>
-    <extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.base</extensionID>
-    <extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.basement</extensionID>
-    <extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.measurementBase</extensionID>
-    <extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.stats</extensionID>
-    <extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.tasks</extensionID>
+        <extensionID>com.myflashlab.air.extensions.dependency.androidSupport.arch</extensionID>
+        <extensionID>com.myflashlab.air.extensions.dependency.androidSupport.core</extensionID>
+        <extensionID>com.myflashlab.air.extensions.dependency.androidSupport.v4</extensionID>
+        <extensionID>com.myflashlab.air.extensions.dependency.firebase.analytics</extensionID>
+        <extensionID>com.myflashlab.air.extensions.dependency.firebase.common</extensionID>
+        <extensionID>com.myflashlab.air.extensions.dependency.firebase.iid</extensionID>
+        <extensionID>com.myflashlab.air.extensions.dependency.firebase.measurement.connector</extensionID>
+        <extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.base</extensionID>
+        <extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.basement</extensionID>
+        <extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.measurementBase</extensionID>
+        <extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.ads</extensionID>
+        <extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.stats</extensionID>
+        <extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.tasks</extensionID>
 	
   </extensions>
 -->

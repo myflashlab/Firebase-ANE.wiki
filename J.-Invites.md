@@ -1,4 +1,9 @@
-## Firebase Invites ##
+# Firebase Invites is deprecated. It's functionality is moved into [DynamicLinks ANE](https://github.com/myflashlab/Firebase-ANE/wiki/I.3-Create-Dynamic-Links). #
+
+
+
+
+
 Firebase Invites are an out-of-the-box solution for app referrals and sharing via email or SMS. To customize the invitation user experience, or to generate links programmatically, use [Firebase Dynamic Links](http://www.myflashlabs.com/product/dynamic-links-firebase-air-native-extension). 
 
 Word of mouth is one of the most effective ways of getting users to install your app. In a [recent study](https://think.storage.googleapis.com/docs/mobile-app-marketing-insights.pdf) of thousands of smartphone users, researchers found that the # 1 reason people discovered an app is because they heard about it from a friend or colleague. Firebase Invites makes it easy to turn your app's users into your app's strongest advocates.

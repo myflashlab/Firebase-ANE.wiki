@@ -19,7 +19,6 @@ Feature | On-device | Cloud
 [Barcode scanning](https://github.com/myflashlab/Firebase-ANE/wiki/M.4-Scan-Barcodes) | yes | no
 [Image labeling](https://github.com/myflashlab/Firebase-ANE/wiki/M.5-Label-Images) | yes | yes
 [Landmark recognition](https://github.com/myflashlab/Firebase-ANE/wiki/M.6-Recognize-Landmarks) | no | yes
-[Custom model inference](https://github.com/myflashlab/Firebase-ANE/wiki/M.7-Custom-Models) | yes | no
 
 **NOTICE:** Use of ML Kit to access Cloud ML functionality is subject to the Google Cloud Platform License Agreement and Service Specific Terms, and billed accordingly. For billing information, see the Firebase Pricing page. 
 

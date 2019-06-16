@@ -28,10 +28,13 @@ DynamicLinks.listener.addEventListener(DynamicLinksEvents.INVOKE, onDynamicLinks
 function onDynamicLinksInvoke(e:DynamicLinksEvents):void
 {
 	trace("e.link = " + e.link);
+	trace("e.invitationId = " + e.invitationId);
 }
 ```
 
 if ```e.link``` is not null, then you can decided where to take your users based on the deeplink address.
+
+if ```e.invitationId``` is available, you will know that this link is sent by someone inviting you to use the app. You can sue this id to identify that.
 
 
 

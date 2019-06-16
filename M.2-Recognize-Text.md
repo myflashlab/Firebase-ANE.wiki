@@ -7,24 +7,12 @@ Text recognition can automate tedious data entry for credit cards, receipts, and
 
 You can use ML Kit to recognize text in images. ML Kit has both a general-purpose API suitable for recognizing text in images, such as the text of a street sign, and an API optimized for recognizing the text of documents. The general-purpose API has both on-device and cloud-based models. Document text recognition is available only as a cloud-based model. See the overview for a comparison of the cloud and on-device models.
 
-------------
-## Beta ANE ##
-This ANE is still in early beta phase and supports Text Recognition on-device only at the moment. we will be adding other features soon.
-
-## Known bug in AIR SDK ##
-There's another [known bug](https://tracker.adobe.com/#/view/AIR-4198726) in AIR SDK which prevents you from compiling your app when using Firebase MLKit ANE. While we are hoping that Adobe can fix this bug as soon as possible, there's a workaround explained in the [bug link](https://tracker.adobe.com/#/view/AIR-4198726) which you can use.  
-
-------------
-
-## AS3 Usage: ##
+## Create a VisionImage first: ##
 ```actionscript
 import com.myflashlab.air.extensions.firebase.mlkit.*;
 
 // initialize ML Kit AFTER FirebaseCore is successfully started
 Mlkit.init();
-
-// use files at this location "File.applicationStorageDirectory"
-var image:File = File.applicationStorageDirectory.resolvePath("myImageWithSomeText.jpg");
 
 /*
     You can create VisionImage instance from BitmapData, File or ByteArray
@@ -34,22 +22,44 @@ var image:File = File.applicationStorageDirectory.resolvePath("myImageWithSomeTe
     Mlkit.createVisionImageFromBytes
 */
 
-// create a VisionImage.
-var visionImg:VisionImage = Mlkit.createVisionImageFromFile(image);
+var image:File = File.applicationDirectory.resolvePath("img.jpg");
 
-// pass the VisionImage instance to Mlkit.textDetector.process method and wait for results
-Mlkit.textDetector.process(visionImg, function ($txt:VisionText, $error:Error):void
+// This is beta version and for some reason, creating vision 
+// images from file is not working! instead you may use 
+// BitmapData for now!
+
+var loader:Loader = new Loader();
+loader.load(new URLRequest(image.url));
+loader.contentLoaderInfo.addEventListener(Event.COMPLETE, function loaderComplete(e:Event):void
 {
-	if($error)
-	{
-		trace($error.message);
-	}
+	var bm:Bitmap = e.target.content as Bitmap;
+
+	// create a VisionImage
+	var visionImg:VisionImage = Mlkit.createVisionImageFromBitmapData(bm.bitmapData);
 				
-	if($txt)
-	{
-		trace($txt.toString());
-	}
+	trace("visionImg.id = " + visionImg.id);
+});
+```
+
+## Extract information from the image ##
+
+```actionscript
+// (Optional) initialize an instance of TextRecognizerCloudOptions
+//var options:TextRecognizerCloudOptions = new TextRecognizerCloudOptions();
+//options.languageHints = 
+//options.modelType = 
+//...
+
+// get an instance of TextRecognizer
+var detector:TextRecognizer = Mlkit.initTextRecognizer(Mlkit.ON_DEVICE, options);
+
+// process the image and wait for results
+detector.process(visionImg, function ($visionText:VisionText, $error:Error):void
+{
+	if($error) trace($error.message);
 				
-	Mlkit.textDetector.close();
+	if($visionText) trace($visionText.toString());
+				
+	detector.close();
 });
 ```

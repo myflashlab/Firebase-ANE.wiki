@@ -28,6 +28,7 @@ To initiate the authentication flow, present the user with an interface that pro
 
 ```actionscript
 var settings:ActionCodeSettings = new ActionCodeSettings("https://example.com/");
+settings.dynamicLinkDomain = "yourURLPrefix.page.link";
 settings.handleCodeInApp = true; // The sign-in operation has to always be completed in the app.
 settings.iOSBundleID = NativeApplication.nativeApplication.applicationID;
 settings.androidPackageName = "air." + NativeApplication.nativeApplication.applicationID;

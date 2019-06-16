@@ -9,11 +9,36 @@ The Realtime Database provides a declarative rules language that allows you to d
 ## Add the Realtime Database to your app ##
 Before adding the Firebase realtime database (or any of the other Firebase child ANEs) to your AdobeAIR app, you need to make sure you have setup the [firebaseCore.ane](https://github.com/myflashlab/Firebase-ANE/wiki/A.3.-Add-the-SDK) correctly in your project. To add the realtime database, you need to add the required ANEs and Frameworks to your project. These dependencies are explained in details in [this document](https://github.com/myflashlab/Firebase-ANE/blob/master/Dependencies.md).
 
-**Air manifest .xml file**
-If you have already added ```firebaseCore.ane``` to your manifest .xml file, then you are OK to continue with the realtime database. It does not require any extra settings to the manifest. However, you need to make sure you have added the required ANEs:
+**AIR manifest .xml file**  
+Beside changes you need to make to your manifest .xml file when implementing the ```firebaseCore.ane``` you need to add the following changes also to make the DB ANE work properly:
 
 ```xml
-  <extensions>
+
+<!-- 
+	Add this meta-data tag under <service android:name="com.google.firebase.components.ComponentDiscoveryService" android:exported="false">
+
+	You should have added the above service tag when you were implementing the FirebaseCore ANE.
+-->
+
+<service android:name="com.google.firebase.components.ComponentDiscoveryService" android:exported="false">
+
+	<!--
+		Other meta-data tags required by other ANEs.
+	-->
+
+	<!-- Required by firebase_database.ane -->
+	<meta-data
+		android:name="com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar"
+		android:value="com.google.firebase.components.ComponentRegistrar"/>
+
+</service>
+
+
+
+
+
+
+<extensions>
 	
 	<!-- 
 		Required ANEs for the Firebase Core ANE comes here first.
@@ -30,5 +55,5 @@ If you have already added ```firebaseCore.ane``` to your manifest .xml file, the
 	<extensionID>com.myflashlab.air.extensions.dependency.firebase.database</extensionID>
 	<extensionID>com.myflashlab.air.extensions.dependency.firebase.database.collection</extensionID>
 	
-  </extensions>
+</extensions>
 ```

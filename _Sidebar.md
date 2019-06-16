@@ -39,13 +39,6 @@
 5. [View Analytics](https://github.com/myflashlab/Firebase-ANE/wiki/I.5-View-Analytics-Data)
 
 ----------------------------
-[Get Started with Invites](https://github.com/myflashlab/Firebase-ANE/wiki/J.-Invites)
-
-1. [Add Invites ANE](https://github.com/myflashlab/Firebase-ANE/wiki/J.1-Add-Invites)
-2. [Send Invitations](https://github.com/myflashlab/Firebase-ANE/wiki/J.2-Send-Invitation)
-3. [Receive Invitations](https://github.com/myflashlab/Firebase-ANE/wiki/J.3-Receive-Invitation)
-
-----------------------------
 
 [Get Started with Authentication](https://github.com/myflashlab/Firebase-ANE/wiki/D.-Authentication)
 

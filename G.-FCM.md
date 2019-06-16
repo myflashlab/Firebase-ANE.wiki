@@ -7,7 +7,7 @@ Using FCM, you can notify a client app that new email or other data is available
 Capability | Description
 ------------ | -------------
 Send notification messages or data messages | Send notification messages that are displayed to your user. Or send data messages and determine completely what happens in your application code. See [Message types](https://firebase.google.com/docs/cloud-messaging/concept-options.html#notifications_and_data_messages).
-Versatile message targeting | Distribute messages to your client app in any of three ways � to single devices, to groups of devices, or to devices subscribed to topics. 
+Versatile message targeting | Distribute messages to your client app in any of three ways to single devices, to groups of devices, or to devices subscribed to topics. 
 Send messages from client apps (Coming soon) | Send acknowledgments, chats, and other messages from devices back to your server over FCM's reliable and battery-efficient connection channel.
 
 ## How does it work? ##

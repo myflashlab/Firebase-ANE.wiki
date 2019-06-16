@@ -6,7 +6,7 @@
 ## Add the FCM ANE to your app ##
 Before adding the FCM (or any of the other Firebase child ANEs) to your AdobeAIR app, you need to make sure you have setup the [firebaseCore.ane](https://github.com/myflashlab/Firebase-ANE/wiki/A.3.-Add-the-SDK) correctly in your project. To add the FCM, you need to add the required ANEs and Frameworks to your project. These dependencies are explained in details in [this document](https://github.com/myflashlab/Firebase-ANE/blob/master/Dependencies.md).
 
-**AIR manifest .xml file**
+**AIR manifest .xml file**  
 Beside changes you need to make to your manifest .xml file when implementing the ```firebaseCore.ane``` you need to add the following changes also to make the FCM ANE works properly:
 
 ```xml
@@ -20,7 +20,7 @@ Beside changes you need to make to your manifest .xml file when implementing the
 				-->
 				
 				<!-- Required by firebase_messaging.ane -->
-				<service android:name="com.myflashlab.firebase.fcm.MyFirebaseMessagingService">
+				<service android:name="com.myflashlab.firebase.fcm.MyFirebaseMessagingService" android:exported="false">
 					<intent-filter>
 						<action android:name="com.google.firebase.MESSAGING_EVENT"/>
 					</intent-filter>

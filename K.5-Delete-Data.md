@@ -27,7 +27,7 @@ function onDocDeleteSuccess(e:FirestoreEvents):void
 ```
 
 ## Delete fields ##
-To delete specific fields from a document, use ```FieldValue.DELETE``` const when you update a document:
+To delete specific fields from a document, use ```FieldValue.DELETE()``` method when you update a document:
 
 ```actionscript
 var document:DocumentReference = Firestore.collection("data").document("one");
@@ -35,7 +35,7 @@ document.addEventListener(FirestoreEvents.DOCUMENT_UPDATE_SUCCESS, onFieldDelete
 document.addEventListener(FirestoreEvents.DOCUMENT_UPDATE_FAILURE, onFieldDeleteFailure);
 	
 // Remove the 'stringExample' field from the document
-document.update({stringExample: FieldValue.DELETE});
+document.update({stringExample: FieldValue.DELETE()});
 
 function onFieldDeleteFailure(e:FirestoreEvents):void
 {

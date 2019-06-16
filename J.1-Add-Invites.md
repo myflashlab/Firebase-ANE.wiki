@@ -1,3 +1,5 @@
+# Firebase Invites is deprecated. It's functionality is moved into [DynamicLinks ANE](https://github.com/myflashlab/Firebase-ANE/wiki/I.3-Create-Dynamic-Links). #
+
 ## Connect your AdobeAIR app to Firebase ##
 1. Make sure you are considering the [minimum requirements](https://github.com/myflashlab/Firebase-ANE/wiki/A.1.-Prerequisites) for running Firebase.
 2. [Install the Firebase SDK.](https://github.com/myflashlab/Firebase-ANE/wiki/A.2.-Add-Firebase-to-your-app)
@@ -17,7 +19,7 @@ GoogleSignIn.bundle
 GPPACLPickerResources.bundle
 ```
 
-**AIR manifest .xml file**
+**AIR manifest .xml file**  
 To setup Invites in your app, you first need to setup [Firebase Core](https://github.com/myflashlab/Firebase-ANE/wiki/A.4.-Initialize-Firebase-in-your-app), then you must add changes explained for [Dynamic links](https://github.com/myflashlab/Firebase-ANE/wiki/I.1-Add-Dynamic-links#add-the-analytics-ane-to-your-app). Finally you need to add the following to your manifest to make sure Invites can work correctly in your app:
 
 ```xml

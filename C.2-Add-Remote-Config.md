@@ -11,10 +11,38 @@
 ## Add the Remote Config ANE to your app ##
 Before adding the Remote Config (or any of the other Firebase child ANEs) to your AdobeAIR app, you need to make sure you have setup the [firebaseCore.ane](https://github.com/myflashlab/Firebase-ANE/wiki/A.3.-Add-the-SDK) correctly in your project. To add the Remote Config, you need to add the required ANEs and Frameworks to your project. These dependencies are explained in details in [this document](https://github.com/myflashlab/Firebase-ANE/blob/master/Dependencies.md).
 
-**Air manifest .xml file**
-If you have already added ```firebaseCore.ane``` to your manifest .xml file, then you are OK to continue with the realtime database. It does not require any extra settings to the manifest. However, you need to make sure you have added the required ANEs:
+**Air manifest .xml file**  
+Beside changes you need to make to your manifest .xml file when implementing the ```firebaseCore.ane``` you need to add the following changes also to make the RemoteConfig ANE work properly:
 
 ```xml
+
+<!-- 
+	Add this meta-data tag under <service android:name="com.google.firebase.components.ComponentDiscoveryService" android:exported="false">
+
+	You should have added the above service tag when you were implementing the FirebaseCore ANE.
+-->
+
+<service android:name="com.google.firebase.components.ComponentDiscoveryService" android:exported="false">
+
+	<!--
+		Other meta-data tags required by other ANEs.
+	-->
+
+	<!-- Required by firebase_config.ane -->
+	<meta-data
+		android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar"
+		android:value="com.google.firebase.components.ComponentRegistrar"/>
+
+	<!-- Required by firebase_abt.ane -->
+	<meta-data
+		android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar"
+		android:value="com.google.firebase.components.ComponentRegistrar"/>
+
+</service>
+
+
+
+
   <extensions>
 	
 	<!-- 
@@ -30,6 +58,7 @@ If you have already added ```firebaseCore.ane``` to your manifest .xml file, the
 		These dependencies are not required on the iOS side.
 	-->
 	<extensionID>com.myflashlab.air.extensions.dependency.firebase.config</extensionID>
+	<extensionID>com.myflashlab.air.extensions.dependency.firebase.abt</extensionID>
 	
   </extensions>
 ```

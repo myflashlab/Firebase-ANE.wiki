@@ -12,12 +12,12 @@ Beside changes you need to make to your manifest .xml file when implementing the
 ```xml
 
 <!-- 
-	Add this meta-data tag under <service android:name="com.google.firebase.components.ComponentDiscoveryService">
+	Add this meta-data tag under <service android:name="com.google.firebase.components.ComponentDiscoveryService" android:exported="false">
 
 	You should have added the above service tag when you were implementing the FirebaseCore ANE.
 -->
 
-<service android:name="com.google.firebase.components.ComponentDiscoveryService">
+<service android:name="com.google.firebase.components.ComponentDiscoveryService" android:exported="false">
 
 	<!--
 		Other meta-data tags required by FirebaseCore or FirebaseAuth ANE.
@@ -49,10 +49,11 @@ Beside changes you need to make to your manifest .xml file when implementing the
 	<extensionID>com.myflashlab.air.extensions.dependency.firebase.database.collection</extensionID>
 	<extensionID>com.myflashlab.air.extensions.dependency.firebase.firestore</extensionID>
 	<extensionID>com.myflashlab.air.extensions.dependency.firebase.addons</extensionID>
+	<extensionID>com.myflashlab.air.extensions.dependency.firebase.auth</extensionID>
 	<extensionID>com.myflashlab.air.extensions.dependency.gson</extensionID>
 	
   </extensions>
 ```
 
 ## Add Firestore iOS Resources ##
-In the Firebase iOS SDK [you downloaded](https://github.com/myflashlab/Firebase-ANE/blob/master/Dependencies.md), go to ```Firestore\Resources``` and copy ```gRPCCertificates.bundle``` to the bin folder of your AIR project. (next to your main app's .swf file at the root of your app) Make sure this file is included in your app package.
+In the Firebase iOS SDK you downloaded from [this page](https://github.com/myflashlab/Firebase-ANE/blob/master/Dependencies.md), go to ```Firestore\Resources``` and copy ```gRPCCertificates.bundle``` to the assets folder of your AIR project. (next to your main app's .swf file at the root of your app) Make sure this file is included in your app package.

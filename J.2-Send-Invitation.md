@@ -1,3 +1,5 @@
+# Firebase Invites is deprecated. It's functionality is moved into [DynamicLinks ANE](https://github.com/myflashlab/Firebase-ANE/wiki/I.3-Create-Dynamic-Links). #
+
 ## Send invitations ##
 Start by building an invitation using the [InvitesBuilder Class](http://myflashlab.github.io/asdoc/com/myflashlab/air/extensions/firebase/invites/InvitesBuilder.html). While building the invitation object, you can customize it easily. Read the asdoc to know how you can customize it on Android and iOS.
 

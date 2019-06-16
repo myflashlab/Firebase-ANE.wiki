@@ -43,4 +43,4 @@ Firebase.iid.getID();
 */
 Firebase.iid.getInstanceId();
 ```
-For more advanced usages of the iid API, refer to the [asdoc here](http://myflashlab.github.io/asdoc/com/myflashlab/air/extensions/firebase/core/FirebaseInstanceId.html#getToken()).
+For more advanced usages of the iid API, refer to the [asdoc here](https://myflashlab.github.io/asdoc/com/myflashlab/air/extensions/firebase/core/FirebaseInstanceId.html#getToken()).

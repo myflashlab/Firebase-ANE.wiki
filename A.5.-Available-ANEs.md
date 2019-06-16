@@ -5,7 +5,6 @@ These ANEs are available for the different Firebase features.
 * [firebaseRemoteConfig.ane](https://github.com/myflashlab/Firebase-ANE/wiki/C.2-Add-Remote-Config)
 * [firebaseAuth.ane](https://github.com/myflashlab/Firebase-ANE/wiki/D.1-Add-Authentication)
 * [firebaseDynamicLinks.ane](https://github.com/myflashlab/Firebase-ANE/wiki/I.1-Add-Dynamic-links)
-* [firebaseInvites.ane](https://github.com/myflashlab/Firebase-ANE/wiki/J.1-Add-Invites)
 * [firebaseStorage.ane](https://github.com/myflashlab/Firebase-ANE/wiki/E.1-Add-Storage)
 * [firebaseAnalytics.ane](https://github.com/myflashlab/Firebase-ANE/wiki/H.1-Add-Analytics)
 * [firebaseCrashlytics.ane](https://github.com/myflashlab/Firebase-ANE/wiki/L.1-Add-Crashlytics) 

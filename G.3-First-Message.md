@@ -59,7 +59,7 @@ Key: Authorization, Value: key=<your-server-key>
 
 To learn more about how you should send notifications using your own server, you need to refer to Firebase original FCM documents. You may also find the information on [this issue](https://github.com/firebase/quickstart-android/issues/20) helpful.
 
-**Moreover, we have written a very helpful post about how you can build your own FCM console for sending out FCM messages. You can [find the article here](http://www.myflashlabs.com/send-fcm-messages-server/).**
+**Moreover, we have written a very helpful post about how you can build your own FCM console for sending out FCM messages. You can [find the article here](https://www.myflashlabs.com/send-fcm-mobile-notification-computer/).**
 
 ## Receive payload data when opening the app from notification ##
 When your app is closed/in background, an FCM message will result in creating a notification. When you click on the notification, your app opens and you can listen to ```InvokeEvent.INVOKE``` event to read the payload data that your message may include.

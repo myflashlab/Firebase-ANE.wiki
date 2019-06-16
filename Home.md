@@ -1,7 +1,7 @@
 Thanks for your interest in our [Firebase AIR Native Extension](http://www.myflashlabs.com/product/firebase-air-native-extension/). This Wiki includes all the information you would need to setup Firebase services in your AIR app. But before talking about the tech side, let's take a few minutes and see why Firebase is such a big deal.
 
 ### What is firebase and what does it do? ###
-[In Google words](https://firebase.google.com/docs/), Firebase is:
+[In Google words:](https://firebase.google.com/docs/)
 >Firebase gives you the tools to develop high-quality apps, grow your user base, and earn more money. We cover the essentials so you can monetize your business and focus on your users. 
 
 Firebase gives you the tools to develop high-quality apps, grow your user base, and earn more money. It covers the essentials so you can monetize your business and focus on your users.
@@ -19,7 +19,6 @@ Moreover, Firebase [pricing plan](https://firebase.google.com/pricing/) is unbel
 * [Remote Config](http://www.myflashlabs.com/product/remote-config-firebase-air-native-extension/) Customize your app on the fly 
 * [Crashlytics](http://www.myflashlabs.com/product/crashlytics-firebase-air-native-extension/) Keep your app stable  
 * [Dynamic Links](http://www.myflashlabs.com/product/dynamic-links-firebase-air-native-extension) Send users to the right place inside your app 
-* [Invites](http://www.myflashlabs.com/product/invites-firebase-air-native-extension) Empower your users to share your app 
 * [MLKit](http://www.myflashlabs.com/product/mlkit-firebase-air-native-extension) Empower your users to share your app 
 
 With the Firebase Air Native Extension, we are providing you with native access to all these Firebase features.

@@ -66,7 +66,7 @@ var docData:Object = {
 	stringExample: "Hello world!",
 	booleanExample: true,
 	numberExample: 3.14159265,
-	serverTime:FieldValue.TIMESTAMP,
+	serverTime:FieldValue.TIMESTAMP(),
 	arrayExample:[
 		"Hello world!",
 		false,

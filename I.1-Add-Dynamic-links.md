@@ -7,10 +7,33 @@
 ## Add DynamicLinks ANE to your app ##
 Before adding Dynamic Links (or any of the other Firebase child ANEs) to your AdobeAIR app, you need to make sure you have setup the [firebaseCore.ane](https://github.com/myflashlab/Firebase-ANE/wiki/A.3.-Add-the-SDK) correctly in your project. To add Dynamic Links, you need to add the required ANEs and Frameworks to your project. These dependencies are explained in details in [this document](https://github.com/myflashlab/Firebase-ANE/blob/master/Dependencies.md).
 
-**AIR manifest .xml file**
+**AIR manifest .xml file**  
 Beside changes you need to make to your manifest .xml file when implementing the ```firebaseCore.ane``` you need to add the following changes also to make the Dynamic Links ANE work properly:
 
 ```xml
+<!-- 
+	Add this meta-data tag under <service android:name="com.google.firebase.components.ComponentDiscoveryService" android:exported="false">
+
+	You should have added the above service tag when you were implementing the FirebaseCore ANE.
+-->
+
+<service android:name="com.google.firebase.components.ComponentDiscoveryService" android:exported="false">
+
+	<!--
+		Other meta-data tags required by other ANEs.
+	-->
+
+	<!-- Required by firebase_dynamicLinks.ane -->
+	<meta-data
+	android:name="com.google.firebase.components:com.google.firebase.dynamiclinks.internal.FirebaseDynamicLinkRegistrar"
+	android:value="com.google.firebase.components.ComponentRegistrar"/>
+
+</service>
+
+
+
+
+
 <android>
 	<manifestAdditions>
 		<manifest android:installLocation="auto">
@@ -73,14 +96,14 @@ Beside changes you need to make to your manifest .xml file when implementing the
         -->
         
         <!--
-            Required for DynamicLinks. Replace "r23kg" with your own app_code.
-            To know what is your own app_code value, go to the "Dynamic Links" section
-            in your Firebase Console and there you will see a URL like: https://r23kg.app.goo.gl/
-            then, your app_code will be "r23kg"
+            Go to your Firebase console/dynamicLinks and create
+			your URL Prefix, it looks like: https://YOUR_URL_PREFIX.page.link/xxxx
+
+			You must set the associated-domains to "YOUR_URL_PREFIX.page.link"
         -->
         <key>com.apple.developer.associated-domains</key>
         <array>
-            <string>applinks:r23kg.app.goo.gl</string>
+            <string>applinks:YOUR_URL_PREFIX.page.link</string>
         </array>
 		
 	</Entitlements>
@@ -100,7 +123,6 @@ Beside changes you need to make to your manifest .xml file when implementing the
 	<!-- To support Firebase DynamicLinks -->
 	<extensionID>com.myflashlab.air.extensions.firebase.dynamicLinks</extensionID>
 	<extensionID>com.myflashlab.air.extensions.dependency.firebase.dynamicLinks</extensionID>
-	<extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.appinvite</extensionID>
 	
 </extensions>
 ```

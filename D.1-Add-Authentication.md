@@ -6,22 +6,24 @@
 ## Add the Authentication ANE to your app ##
 Before adding the Authentication (or any of the other Firebase child ANEs) to your AdobeAIR app, you need to make sure you have setup the [firebaseCore.ane](https://github.com/myflashlab/Firebase-ANE/wiki/A.3.-Add-the-SDK) correctly in your project. To add the Authentication, you need to add the required ANEs and Frameworks to your project. These dependencies are explained in details in [this document](https://github.com/myflashlab/Firebase-ANE/blob/master/Dependencies.md).
 
-**IMPORTANT:** FirebaseAuth ANE has many APIs dependent on DynamicLinks and Invites. It is highly recommended to implement Firebase DynamicLinks and Invites prior to start with Firebase Authentication.
+**IMPORTANT:** FirebaseAuth ANE has many APIs dependent on DynamicLinks. It is highly recommended to implement Firebase DynamicLinks prior to start with Firebase Authentication.
 
 **Air manifest .xml file**
+
+Beside changes you need to make to your manifest .xml file when implementing the ```firebaseCore.ane``` you need to add the following changes also to make the Auth ANE work properly:
 
 ```xml
 
 <!-- 
-	Add this meta-data tag under <service android:name="com.google.firebase.components.ComponentDiscoveryService">
+	Add this meta-data tag under <service android:name="com.google.firebase.components.ComponentDiscoveryService" android:exported="false">
 
 	You should have added the above service tag when you were implementing the FirebaseCore ANE.
 -->
 
-<service android:name="com.google.firebase.components.ComponentDiscoveryService">
+<service android:name="com.google.firebase.components.ComponentDiscoveryService" android:exported="false">
 
 	<!--
-		Other meta-data tags required by FirebaseCore or FirebaseFirestore ANE.
+		Other meta-data tags required by other ANEs.
 	-->
 
 	<!-- Required by firebase_auth.ane -->
@@ -39,14 +41,14 @@ Before adding the Authentication (or any of the other Firebase child ANEs) to yo
 	Add this Activity inside the main <application tag of your Android section.
 -->
 
-		<!-- Required by firebase_auth.ane -->
-                <activity
-                    android:name="com.google.firebase.auth.internal.FederatedSignInActivity"
-                    android:excludeFromRecents="true"
-                    android:exported="true"
-                    android:launchMode="singleInstance"
-                    android:permission="com.google.firebase.auth.api.gms.permission.LAUNCH_FEDERATED_SIGN_IN"
-                    android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+<!-- Required by firebase_auth.ane -->
+<activity
+	android:name="com.google.firebase.auth.internal.FederatedSignInActivity"
+	android:excludeFromRecents="true"
+	android:exported="true"
+	android:launchMode="singleTask"
+	android:permission="com.google.firebase.auth.api.gms.permission.LAUNCH_FEDERATED_SIGN_IN"
+	android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
 
 
 

@@ -23,7 +23,12 @@ Feature | On-device | Cloud
 **NOTICE:** Use of ML Kit to access Cloud ML functionality is subject to the Google Cloud Platform License Agreement and Service Specific Terms, and billed accordingly. For billing information, see the Firebase Pricing page. 
 
 ## Get started with Firebase MLKit in AdobeAIR ##
-* [Add MLKit ANE to your project](https://github.com/myflashlab/Firebase-ANE/wiki/M.1-Add-Mlkit)
+* [Add MLKit ANE to your project](https://github.com/myflashlab/Firebase-ANE/wiki/M.1-Add-Mlkit)  
+* [Recognize Text](https://github.com/myflashlab/Firebase-ANE/wiki/M.2-Recognize-Text)
+* [Detect Faces](https://github.com/myflashlab/Firebase-ANE/wiki/M.3-Detect-Faces)
+* [Scan Barcodes](https://github.com/myflashlab/Firebase-ANE/wiki/M.4-Scan-Barcodes)
+* [Label Images](https://github.com/myflashlab/Firebase-ANE/wiki/M.5-Label-Images)
+* [Recognize Landmarks](https://github.com/myflashlab/Firebase-ANE/wiki/M.6-Recognize-Landmarks)
 
 --------------------------------------
 **DISCRIMINATION:** Firebase SDKs are developed by Google and they own every copyright to the Firebase "native" projects. However, we have used their "compiled" native SDKs to develop the ActionScript API to be used in AdobeAIR mobile projects. Moreover, as far as the documentations, we have copied and when needed has modified the Google documents so it will fit the needs of AdobeAIR community. If you wish to see the original documentations in Android/iOS, [visit here](https://firebase.google.com/docs/). But if you are interested to do things in AdobeAIR, then you are in the right place.

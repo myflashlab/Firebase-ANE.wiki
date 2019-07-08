@@ -10,16 +10,18 @@ We believe that the Firebase project is awesome and will help mobile app develop
 
 Moreover, Firebase [pricing plan](https://firebase.google.com/pricing/) is unbelievably generous! You can start with a free plan and upgrade only if your app is a hit. You pay as you go, risk free! Below is the list of all the current services which Firebase provides that we have developed AIR Native Extensions for.
 
-* [Analytics](http://www.myflashlabs.com/product/analytics-firebase-air-native-extension/) Reimagine analytics for mobile 
-* [Cloud Messaging (FCM)](http://www.myflashlabs.com/product/fcm-firebase-air-native-extension/) Deliver and receive messages across platforms reliably 
-* [Authentication](http://www.myflashlabs.com/product/authentication-firebase-air-native-extension/) Reduce friction with robust authentication 
-* [Firestore](http://www.myflashlabs.com/product/firestore-firebase-air-native-extension/) Store and sync app data at global scale
-* [Realtime Database](http://www.myflashlabs.com/product/realtime-database-firebase-air-native-extension/) Store and sync app data in realtime 
-* [Storage](http://www.myflashlabs.com/product/storage-firebase-air-native-extension/) Store files with ease 
-* [Remote Config](http://www.myflashlabs.com/product/remote-config-firebase-air-native-extension/) Customize your app on the fly 
-* [Crashlytics](http://www.myflashlabs.com/product/crashlytics-firebase-air-native-extension/) Keep your app stable  
-* [Dynamic Links](http://www.myflashlabs.com/product/dynamic-links-firebase-air-native-extension) Send users to the right place inside your app 
-* [MLKit](http://www.myflashlabs.com/product/mlkit-firebase-air-native-extension) Empower your users to share your app 
+* [Analytics](https://www.myflashlabs.com/product/analytics-firebase-air-native-extension/) Reimagine analytics for mobile 
+* [Cloud Messaging (FCM)](https://www.myflashlabs.com/product/fcm-firebase-air-native-extension/) Deliver and receive messages across platforms reliably 
+* [Authentication](https://www.myflashlabs.com/product/authentication-firebase-air-native-extension/) Reduce friction with robust authentication 
+* [Firestore](https://www.myflashlabs.com/product/firestore-firebase-air-native-extension/) Store and sync app data at global scale
+* [Realtime Database](https://www.myflashlabs.com/product/realtime-database-firebase-air-native-extension/) Store and sync app data in realtime 
+* [Functions](https://www.myflashlabs.com/product/functions-firebase-air-native-extension/) Run backend code in response to events
+* [Storage](https://www.myflashlabs.com/product/storage-firebase-air-native-extension/) Store files with ease 
+* [Remote Config](https://www.myflashlabs.com/product/remote-config-firebase-air-native-extension/) Customize your app on the fly 
+* [Performance](https://www.myflashlabs.com/product/performance-firebase-air-native-extension) Gain insight into your app's performance issues. 
+* [Crashlytics](https://www.myflashlabs.com/product/crashlytics-firebase-air-native-extension/) Keep your app stable  
+* [Dynamic Links](https://www.myflashlabs.com/product/dynamic-links-firebase-air-native-extension) Send users to the right place inside your app 
+* [MLKit](https://www.myflashlabs.com/product/mlkit-firebase-air-native-extension) Empower your users to share your app 
 
 With the Firebase Air Native Extension, we are providing you with native access to all these Firebase features.
 

@@ -8,8 +8,7 @@ Before adding the Authentication (or any of the other Firebase child ANEs) to yo
 
 **IMPORTANT:** FirebaseAuth ANE has many APIs dependent on DynamicLinks. It is highly recommended to implement Firebase DynamicLinks prior to start with Firebase Authentication.
 
-**Air manifest .xml file**
-
+**AIR manifest .xml file**  
 Beside changes you need to make to your manifest .xml file when implementing the ```firebaseCore.ane``` you need to add the following changes also to make the Auth ANE work properly:
 
 ```xml

@@ -1,4 +1,4 @@
-# Firebase Crash is now deprecated. Use [Firebase Crashlytics](https://github.com/myflashlab/Firebase-ANE/wiki/L.-Crashlytics) instead. #
+# Crash is now deprecated. Use [Firebase Crashlytics](https://github.com/myflashlab/Firebase-ANE/wiki/L.-Crashlytics) instead. #
 
 ## Connect your AdobeAIR app to Firebase ##
 1. Make sure you are considering the [minimum requirements](https://github.com/myflashlab/Firebase-ANE/wiki/A.1.-Prerequisites) for running Firebase.

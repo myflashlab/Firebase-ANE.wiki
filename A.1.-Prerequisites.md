@@ -13,10 +13,7 @@ Before you begin, you need a few things set up in your project environment.
 * For DynamicLinks, you must enable **Associated Domains** in your apple developer console.
 
 **On the AIR side**
-* AIR SDK 30+
+* AIR SDK 33+
 * Run on a real device not a simulator.
 * There's a [known bug](https://tracker.adobe.com/#/view/AIR-4198557) in AIR SDK which will prevent you from compiling your app when using Firebase ANEs. While we are waiting for Adobe to fix the bug in the SDK, there's a workaround explained in [this video](https://www.youtube.com/watch?v=m4bwZRCvs2c).
 	* How to fix: copy the file framework *lclang_rt* from xcode *10.1* to your AIR SDK.
-
-* There's another [known bug](https://tracker.adobe.com/#/view/AIR-4198726) in AIR SDK which prevents you from compiling your app when using Firebase ANEs. While we are hoping that Adobe can fix this bug as soon as possible, there's a workaround explained in the [bug link](https://tracker.adobe.com/#/view/AIR-4198726) which you can use. 
-	* How to fix: Copy the new *dx.jar* file from */Users/{username}/Library/Android/sdk/build-tools/28.0.3/lib/dx.jar* (Android SDK build tools 28.0.3) to your AIR SDK at location */Users/{username}/Documents/AIR_32.116/lib/android/bin/dx.jar*

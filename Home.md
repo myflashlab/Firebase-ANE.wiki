@@ -11,7 +11,7 @@ We believe that the Firebase project is awesome and will help mobile app develop
 Moreover, Firebase [pricing plan](https://firebase.google.com/pricing/) is unbelievably generous! You can start with a free plan and upgrade only if your app is a hit. You pay as you go, risk free! Below is the list of all the current services which Firebase provides that we have developed AIR Native Extensions for.
 
 * [Analytics](https://www.myflashlabs.com/product/analytics-firebase-air-native-extension/) Reimagine analytics for mobile 
-* [Cloud Messaging (FCM)](https://www.myflashlabs.com/product/fcm-firebase-air-native-extension/) Deliver and receive messages across platforms reliably 
+* [FCM + OneSignal](https://www.myflashlabs.com/product/fcm-firebase-air-native-extension/) Deliver and receive messages across platforms reliably 
 * [Authentication](https://www.myflashlabs.com/product/authentication-firebase-air-native-extension/) Reduce friction with robust authentication 
 * [Firestore](https://www.myflashlabs.com/product/firestore-firebase-air-native-extension/) Store and sync app data at global scale
 * [Realtime Database](https://www.myflashlabs.com/product/realtime-database-firebase-air-native-extension/) Store and sync app data in realtime 
@@ -21,7 +21,7 @@ Moreover, Firebase [pricing plan](https://firebase.google.com/pricing/) is unbel
 * [Performance](https://www.myflashlabs.com/product/performance-firebase-air-native-extension) Gain insight into your app's performance issues. 
 * [Crashlytics](https://www.myflashlabs.com/product/crashlytics-firebase-air-native-extension/) Keep your app stable  
 * [Dynamic Links](https://www.myflashlabs.com/product/dynamic-links-firebase-air-native-extension) Send users to the right place inside your app 
-* [MLKit](https://www.myflashlabs.com/product/mlkit-firebase-air-native-extension) Empower your users to share your app 
+* ~~[MLKit](#) Empower your users to share your app~~
 
 With the Firebase Air Native Extension, we are providing you with native access to all these Firebase features.
 

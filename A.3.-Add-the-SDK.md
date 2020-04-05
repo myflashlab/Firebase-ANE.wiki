@@ -3,11 +3,11 @@ If you would like to integrate any of the Firebase ANEs into your AIR app, the f
 
 Every Firebase ANE is dependent on some other different ANEs or iOS Frameworks. These dependencies are explained in details in [this document](https://github.com/myflashlab/Firebase-ANE/blob/master/Dependencies.md).
 
-**Note1**: When adding an ANE dependency to your project, you don't need to initialize it in your AS3 code. All you have to make sure of is that the dependency ANEs are embedded in your project. To do that, check your manifest .xml file and you must see them indexed. [something like this](https://github.com/myflashlab/Firebase-ANE/blob/master/AIR/Main-app.xml#L241-L254)  
+**Note1**: When adding an ANE dependency to your project, you don't need to initialize it in your AS3 code. All you have to make sure of is that the dependency ANEs are embedded in your project.
 
 **Note2:** Dependency Frameworks for the iOS side, must be copied to your AdobeAIR SDK to the following path: "yourAirSDK\lib\aot\stub"  
 
-**Note3:** Some Firebase child ANEs (Firestore and MLKit) have additional iOS resource files. These resources are mentioned in [this document](https://github.com/myflashlab/Firebase-ANE/blob/master/Dependencies.md). you need to copy them to the root of your project next to your main .swf file. Which is accessible from ```File.applicationDirectory```.
+**Note3:** Some Firebase child ANEs (Firestore) have additional iOS resource files. These resources are mentioned in [this document](https://github.com/myflashlab/Firebase-ANE/blob/master/Dependencies.md). you need to copy them to the root of your project next to your main .swf file. Which is accessible from ```File.applicationDirectory```.
 
 **NOTE4:** If you think configuring Firebase ANEs are time-consuming or confusing, which we also think they are, we suggest you to take a look at the [ANELAB Software](https://github.com/myflashlab/ANE-LAB). We have developed this tool to automate all the hard work required for ANE implementations.
 

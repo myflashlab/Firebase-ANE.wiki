@@ -47,7 +47,7 @@ Beside changes you need to make to your manifest .xml file when implementing ```
 	<!-- Dependency ANEs for Firebase Functions -->
 	<extensionID>com.myflashlab.air.extensions.dependency.firebase.functions</extensionID>
 	<extensionID>com.myflashlab.air.extensions.dependency.firebase.auth</extensionID>
-	<extensionID>com.myflashlab.air.extensions.dependency.firebase.addons</extensionID>
+	<extensionID>com.myflashlab.air.extensions.dependency.firebase.addons.squareup</extensionID>
 	<extensionID>com.myflashlab.air.extensions.dependency.gson</extensionID>
 	
 </extensions>

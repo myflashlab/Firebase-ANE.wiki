@@ -53,13 +53,14 @@
 
 ----------------------------
 
-[Get Started with FCM](https://github.com/myflashlab/Firebase-ANE/wiki/G.-FCM)
+[Get Started with FCM + OneSignal](https://github.com/myflashlab/Firebase-ANE/wiki/G.-FCM)
 
 1. [Add FCM ANE](https://github.com/myflashlab/Firebase-ANE/wiki/G.1-Add-FCM)
 1. [Init FCM ANE](https://github.com/myflashlab/Firebase-ANE/wiki/G.2-Init-FCM)
 1. [Send Your 1st Message](https://github.com/myflashlab/Firebase-ANE/wiki/G.3-First-Message)
 1. [Send Msg to Topics](https://github.com/myflashlab/Firebase-ANE/wiki/G.5-Send-Messages-to-Topics)
 1. [Understanding FCM Messages](https://github.com/myflashlab/Firebase-ANE/wiki/G.8-Understanding-FCM-Messages)
+1. [init OneSignal](https://github.com/myflashlab/Firebase-ANE/wiki/G.9-Init-OneSignal)
 
 ----------------------------
 
@@ -114,18 +115,6 @@
 1. [Download Files to Air](https://github.com/myflashlab/Firebase-ANE/wiki/E.4-Download-Files)
 1. [Use File Metadata](https://github.com/myflashlab/Firebase-ANE/wiki/E.5-Use-File-Metadata)
 1. [Delete Files](https://github.com/myflashlab/Firebase-ANE/wiki/E.6-Delete-Files)
-
-----------------------------
-
-[Get Started with MLKit](https://github.com/myflashlab/Firebase-ANE/wiki/M.-MLKit)
-
-1. [Add MLKit ANE](https://github.com/myflashlab/Firebase-ANE/wiki/M.1-Add-Mlkit)
-1. [Recognize Text](https://github.com/myflashlab/Firebase-ANE/wiki/M.2-Recognize-Text)
-1. [Detect Faces](https://github.com/myflashlab/Firebase-ANE/wiki/M.3-Detect-Faces)
-1. [Scan Barcodes](https://github.com/myflashlab/Firebase-ANE/wiki/M.4-Scan-Barcodes)
-1. [Label Images](https://github.com/myflashlab/Firebase-ANE/wiki/M.5-Label-Images)
-1. [Recognize Landmarks](https://github.com/myflashlab/Firebase-ANE/wiki/M.6-Recognize-Landmarks)
-1. [Custom Models](https://github.com/myflashlab/Firebase-ANE/wiki/M.7-Custom-Models)
 
 ----------------------------
 [Get Started with Functions](https://github.com/myflashlab/Firebase-ANE/wiki/O.-Functions)

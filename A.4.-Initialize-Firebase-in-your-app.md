@@ -85,6 +85,16 @@ FOR ANDROID:
         <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
 
         <!-- 
+            Required by androidx_lifecycle.ane 
+            Change "[YOUR_APP_PACKAGE_NAME]" to your own app package name
+        -->
+        <provider
+            android:name="androidx.lifecycle.ProcessLifecycleOwnerInitializer"
+            android:authorities="[YOUR_APP_PACKAGE_NAME].lifecycle-process"
+            android:exported="false"
+            android:multiprocess="true"/>
+
+        <!-- 
 			Required by the firebase_common.ane 
 			Change "[YOUR_APP_PACKAGE_NAME]" to your own app package name
 		-->
@@ -117,13 +127,7 @@ FOR ANDROID:
                 <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
             </intent-filter>
         </receiver>
-        <service
-            android:name="com.google.firebase.iid.FirebaseInstanceIdService"
-            android:exported="true">
-            <intent-filter android:priority="-500">
-                <action android:name="com.google.firebase.INSTANCE_ID_EVENT"/>
-            </intent-filter>
-        </service>
+        
 		
 		<!-- Required by googlePlayServices_base.ane -->
 		<activity android:name="com.google.android.gms.common.api.GoogleApiActivity"
@@ -162,9 +166,9 @@ Embedding the ANE:
 
     <!-- Dependency ANEs for FirebaseCore -->
     <extensionID>com.myflashlab.air.extensions.dependency.overrideAir</extensionID>
-        <extensionID>com.myflashlab.air.extensions.dependency.androidSupport.arch</extensionID>
-        <extensionID>com.myflashlab.air.extensions.dependency.androidSupport.core</extensionID>
-        <extensionID>com.myflashlab.air.extensions.dependency.androidSupport.v4</extensionID>
+        <extensionID>com.myflashlab.air.extensions.dependency.androidx.arch</extensionID>
+        <extensionID>com.myflashlab.air.extensions.dependency.androidx.core</extensionID>
+        <extensionID>com.myflashlab.air.extensions.dependency.androidx.lifecycle</extensionID>
         <extensionID>com.myflashlab.air.extensions.dependency.firebase.analytics</extensionID>
         <extensionID>com.myflashlab.air.extensions.dependency.firebase.common</extensionID>
         <extensionID>com.myflashlab.air.extensions.dependency.firebase.iid</extensionID>

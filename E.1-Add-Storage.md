@@ -50,6 +50,9 @@ Beside changes you need to make to your manifest .xml file when implementing the
 		These dependencies are not required on the iOS side.
 	-->
 	<extensionID>com.myflashlab.air.extensions.dependency.firebase.storage</extensionID>
+	<extensionID>com.myflashlab.air.extensions.dependency.firebase.auth</extensionID>
+	<extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.flags</extensionID>
+	<extensionID>com.myflashlab.air.extensions.dependency.gson</extensionID>
 	
   </extensions>
 ```

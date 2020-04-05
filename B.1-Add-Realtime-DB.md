@@ -54,6 +54,9 @@ Beside changes you need to make to your manifest .xml file when implementing the
 	-->
 	<extensionID>com.myflashlab.air.extensions.dependency.firebase.database</extensionID>
 	<extensionID>com.myflashlab.air.extensions.dependency.firebase.database.collection</extensionID>
+	<extensionID>com.myflashlab.air.extensions.dependency.firebase.auth</extensionID>
+	<extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.flags</extensionID>
+	<extensionID>com.myflashlab.air.extensions.dependency.gson</extensionID>
 	
 </extensions>
 ```

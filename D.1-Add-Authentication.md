@@ -12,6 +12,8 @@ Before adding the Authentication (or any of the other Firebase child ANEs) to yo
 Beside changes you need to make to your manifest .xml file when implementing the ```firebaseCore.ane``` you need to add the following changes also to make the Auth ANE work properly:
 
 ```xml
+<!-- Android -->
+
 
 <!-- 
 	Add this meta-data tag under <service android:name="com.google.firebase.components.ComponentDiscoveryService" android:exported="false">
@@ -48,6 +50,36 @@ Beside changes you need to make to your manifest .xml file when implementing the
 	android:launchMode="singleTask"
 	android:permission="com.google.firebase.auth.api.gms.permission.LAUNCH_FEDERATED_SIGN_IN"
 	android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+
+
+
+
+
+
+
+
+<!-- iOS -->
+
+<!-- Add REVERSED_CLIENT_ID from the GoogleService-Info.plist file -->
+<key>CFBundleURLTypes</key>
+<array>
+	<dict>
+		<key>CFBundleTypeRole</key>
+		<string>Editor</string>
+		<key>CFBundleURLName</key>
+		<string>google</string>
+		<key>CFBundleURLSchemes</key>
+		<array>
+			<string>{REVERSED_CLIENT_ID}</string>
+		</array>
+	</dict>
+</array>
+
+
+
+
+
+
 
 
 
